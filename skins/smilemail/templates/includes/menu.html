@@ -1,0 +1,60 @@
+<header id="sm-app-header">
+	<button type="button" class="sm-navigation-toggle" aria-label="Recolher menu" aria-expanded="true" aria-controls="layout-sidebar layout-menu"><span aria-hidden="true"></span></button>
+	<div class="sm-brand">
+		<img class="sm-brand-light" src="/images/logo.svg" width="160" height="32" alt="Smile Mail" />
+		<img class="sm-brand-dark" src="/images/logo-dark.svg" width="160" height="32" alt="Smile Mail" />
+	</div>
+	<div class="sm-header-tools" role="toolbar" aria-label="Conta e aparência">
+		<button type="button" class="sm-header-button sm-help" data-sm-command="about" aria-label="Sobre o webmail" title="Sobre o webmail"></button>
+		<button type="button" class="sm-header-button sm-appearance" data-sm-command="theme" aria-label="Alterar aparência" title="Alterar aparência"></button>
+		<button type="button" class="sm-header-button sm-settings" data-sm-command="settings" aria-label="Configurações" title="Configurações"></button>
+		<button type="button" class="sm-account" aria-label="Conta" aria-expanded="false" aria-controls="sm-account-menu">
+			<span class="sm-account-avatar" aria-hidden="true"></span>
+			<span class="sm-account-name"><roundcube:object name="username" /></span>
+		</button>
+	</div>
+	<roundcube:include file="includes/mail-footer.html" condition="env:task == 'mail' and !env:action" />
+	<roundcube:include file="includes/mail-top.html" condition="env:task == 'mail' and !env:action" />
+</header>
+<div id="layout-menu">
+	<h2 id="aria-label-tasknav" class="voice"><roundcube:label name="arialabeltasknav" /></h2>
+	<div class="popover-header">
+		<roundcube:object name="logo" src="/images/logo-small.svg" id="logo" alt="Logo" />
+		<a class="button icon cancel"><span class="inner"><roundcube:label name="close" /></span></a>
+	</div>
+	<div id="taskmenu" class="menu toolbar" role="navigation" aria-labelledby="aria-label-tasknav">
+		<span class="action-buttons">
+			<roundcube:if condition="env:action == 'compose' and env:task == 'mail'" />
+				<roundcube:button command="compose" type="link" class="compose selected"
+					label="compose" title="writenewmessage" innerclass="inner" />
+			<roundcube:else />
+				<roundcube:button command="compose" type="link" class="compose"
+					label="compose" title="writenewmessage" innerclass="inner"
+					data-fab="true" data-fab-task="mail" data-fab-action="none" />
+			<roundcube:endif />
+		</span>
+		<roundcube:if condition="env:action == 'compose' and env:task == 'mail'" />
+			<roundcube:button command="mail" label="mail" type="link" innerClass="inner"
+				class="mail" />
+		<roundcube:else />
+			<roundcube:button command="mail" label="mail" type="link" innerClass="inner"
+				class="mail" classSel="mail selected" />
+		<roundcube:endif />
+		<roundcube:button command="addressbook" label="contacts" type="link" innerClass="inner"
+			class="contacts" classSel="contacts selected" />
+		<roundcube:container name="taskbar" id="taskmenu" />
+		<roundcube:button command="settings" label="settings" type="link" innerClass="inner"
+			class="settings" classSel="settings selected" />
+		<span class="special-buttons">
+			<roundcube:if condition="config:dark_mode_support" />
+				<roundcube:add_label name="darkmode" />
+				<roundcube:add_label name="lightmode" />
+				<roundcube:button name="theme" label="darkmode" type="link" innerClass="inner" class="theme dark" />
+			<roundcube:endif />
+			<roundcube:button name="about" label="about" type="link"
+				class="about" innerClass="inner" onclick="UI.about_dialog(this)" />
+			<roundcube:button command="logout" label="logout" type="link"
+				class="logout" innerClass="inner" />
+		</span>
+	</div>
+</div>

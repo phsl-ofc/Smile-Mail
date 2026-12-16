@@ -1,0 +1,147 @@
+{
+  "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
+  "date": null,
+  "passed": true,
+  "checks": [
+    {
+      "asset": "/styles/smilemail.css",
+      "resolved": "skins/smilemail/styles/smilemail.css",
+      "ok": true
+    },
+    {
+      "asset": "/styles/icons.css",
+      "resolved": "skins/smilemail/styles/icons.css",
+      "ok": true
+    },
+    {
+      "asset": "/images/icons/search.svg",
+      "resolved": "skins/smilemail/images/icons/search.svg",
+      "ok": true
+    },
+    {
+      "asset": "/images/icons/compose.svg",
+      "resolved": "skins/smilemail/images/icons/compose.svg",
+      "ok": true
+    },
+    {
+      "asset": "/smilemail.js",
+      "resolved": "skins/smilemail/smilemail.js",
+      "ok": true
+    },
+    {
+      "asset": "/smilemail-mobile.js",
+      "resolved": "skins/smilemail/smilemail-mobile.js",
+      "ok": true
+    },
+    {
+      "asset": "/styles/mobile.css",
+      "resolved": "skins/smilemail/styles/mobile.css",
+      "ok": true
+    },
+    {
+      "asset": "/styles/styles.min.css",
+      "resolved": ".preview/vendor/skins/elastic/styles/styles.min.css",
+      "ok": true
+    },
+    {
+      "asset": "/styles/print.min.css",
+      "resolved": ".preview/vendor/skins/elastic/styles/print.min.css",
+      "ok": true
+    },
+    {
+      "asset": "/styles/embed.min.css",
+      "resolved": ".preview/vendor/skins/elastic/styles/embed.min.css",
+      "ok": true
+    },
+    {
+      "asset": "/deps/bootstrap.min.css",
+      "resolved": ".preview/vendor/skins/elastic/deps/bootstrap.min.css",
+      "ok": true
+    },
+    {
+      "asset": "/deps/bootstrap.bundle.min.js",
+      "resolved": ".preview/vendor/skins/elastic/deps/bootstrap.bundle.min.js",
+      "ok": true
+    },
+    {
+      "asset": "/ui.js",
+      "resolved": ".preview/vendor/skins/elastic/ui.js",
+      "ok": true
+    },
+    {
+      "asset": "/images/logo.svg",
+      "resolved": "skins/smilemail/images/logo.svg",
+      "ok": true
+    },
+    {
+      "asset": "/images/logo-small.svg",
+      "resolved": "skins/smilemail/images/logo-small.svg",
+      "ok": true
+    },
+    {
+      "asset": "/images/contactpic.svg",
+      "resolved": "skins/smilemail/images/contactpic.svg",
+      "ok": true
+    },
+    {
+      "asset": "/templates/mail.html",
+      "resolved": ".preview/vendor/skins/elastic/templates/mail.html",
+      "ok": true
+    },
+    {
+      "asset": "/templates/message.html",
+      "resolved": "skins/smilemail/templates/message.html",
+      "ok": true
+    },
+    {
+      "asset": "/templates/compose.html",
+      "resolved": ".preview/vendor/skins/elastic/templates/compose.html",
+      "ok": true
+    },
+    {
+      "asset": "/templates/login.html",
+      "resolved": "skins/smilemail/templates/login.html",
+      "ok": true
+    },
+    {
+      "asset": "/templates/includes/layout.html",
+      "resolved": "skins/smilemail/templates/includes/layout.html",
+      "ok": true
+    },
+    {
+      "asset": "/templates/includes/menu.html",
+      "resolved": "skins/smilemail/templates/includes/menu.html",
+      "ok": true
+    },
+    {
+      "asset": "/templates/includes/mail-footer.html",
+      "resolved": "skins/smilemail/templates/includes/mail-footer.html",
+      "ok": true
+    },
+    {
+      "asset": "/templates/includes/mail-top.html",
+      "resolved": "skins/smilemail/templates/includes/mail-top.html",
+      "ok": true
+    },
+    {
+      "test": "native asset URL rewriting",
+      "ok": true
+    },
+    {
+      "test": "layout native objects and branches preserved",
+      "ok": true
+    },
+    {
+      "test": "menu commands and plugin containers preserved",
+      "ok": true
+    },
+    {
+      "test": "login form, CSRF and plugin containers preserved",
+      "ok": true
+    },
+    {
+      "test": "message objects, commands and plugin containers preserved",
+      "ok": true
+    }
+  ]
+}

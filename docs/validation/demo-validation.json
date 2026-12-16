@@ -1,0 +1,334 @@
+{
+  "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
+  "date": "2026-12-16T23:30:50.606Z",
+  "passed": true,
+  "checks": [
+    {
+      "test": "Prefilled demo login",
+      "ok": true
+    },
+    {
+      "test": "Login opens inbox without storing password",
+      "ok": true
+    },
+    {
+      "test": "Inbox header has one live native pagination and four folder shortcuts",
+      "ok": true
+    },
+    {
+      "test": "Header selection selects every message on the page",
+      "ok": true
+    },
+    {
+      "test": "Header selection reflects a partial selection",
+      "ok": true
+    },
+    {
+      "test": "Header selection clears page selection",
+      "ok": true
+    },
+    {
+      "test": "Draft shortcut opens saved drafts and matches sidebar count",
+      "ok": true
+    },
+    {
+      "test": "Sent shortcut opens the same folder as the sidebar",
+      "ok": true
+    },
+    {
+      "test": "Spam shortcut opens its real folder",
+      "ok": true
+    },
+    {
+      "test": "Trash shortcut opens its real folder",
+      "ok": true
+    },
+    {
+      "test": "Missing folder hides only its shortcut",
+      "ok": true
+    },
+    {
+      "test": "Configured special mailbox takes precedence over folder name",
+      "ok": true
+    },
+    {
+      "test": "Native special folder class resolves a custom folder name",
+      "ok": true
+    },
+    {
+      "test": "Desktop navigation collapses",
+      "ok": true
+    },
+    {
+      "test": "Desktop navigation expands",
+      "ok": true
+    },
+    {
+      "test": "Header theme command uses native preference",
+      "ok": true
+    },
+    {
+      "test": "Quick settings opens with keyboard focus and current appearance",
+      "ok": true
+    },
+    {
+      "test": "Comfortable density adjusts real message rows",
+      "ok": true
+    },
+    {
+      "test": "Compact density keeps controls inside the row",
+      "ok": true
+    },
+    {
+      "test": "Quick settings uses native theme preference and distinct unread treatment",
+      "ok": true
+    },
+    {
+      "test": "Escape closes quick settings and restores focus",
+      "ok": true
+    },
+    {
+      "test": "Account menu shows current user",
+      "ok": true
+    },
+    {
+      "test": "Account menu closes",
+      "ok": true
+    },
+    {
+      "test": "Header help opens the demo information",
+      "ok": true
+    },
+    {
+      "test": "Received attachments render below the message with native filename and size",
+      "ok": true
+    },
+    {
+      "test": "Attachment download button dispatches the original Roundcube command and part ID",
+      "ok": true
+    },
+    {
+      "test": "Selected message uses correct content",
+      "ok": true
+    },
+    {
+      "test": "Message without attachments hides the complete attachment panel",
+      "ok": true
+    },
+    {
+      "test": "Reading fills the main area",
+      "ok": true
+    },
+    {
+      "test": "Reading back returns to wide inbox",
+      "ok": true
+    },
+    {
+      "test": "Desktop message has native reply actions below the content",
+      "ok": true
+    },
+    {
+      "test": "Attachment metadata displayed",
+      "ok": true
+    },
+    {
+      "test": "Draft saved locally",
+      "ok": true
+    },
+    {
+      "test": "Drafts folder shows the saved message",
+      "ok": true
+    },
+    {
+      "test": "Saved draft restores body and attachments",
+      "ok": true
+    },
+    {
+      "test": "Simulated send creates Sent item and removes draft",
+      "ok": true
+    },
+    {
+      "test": "Delete moves sent message to trash",
+      "ok": true
+    },
+    {
+      "test": "Contact creation updates list",
+      "ok": true
+    },
+    {
+      "test": "Contact edit updates detail",
+      "ok": true
+    },
+    {
+      "test": "Contact removal updates store",
+      "ok": true
+    },
+    {
+      "test": "Preferences save locally",
+      "ok": true
+    },
+    {
+      "test": "Settings folders use their own list and detail panel",
+      "ok": true
+    },
+    {
+      "test": "Settings identity navigation replaces the preference sections",
+      "ok": true
+    },
+    {
+      "test": "Local search filters messages",
+      "ok": true
+    },
+    {
+      "test": "Search reset restores the folder",
+      "ok": true
+    },
+    {
+      "test": "Native dark mode and preference persist",
+      "ok": true
+    },
+    {
+      "test": "Reload preserves native theme",
+      "ok": true
+    },
+    {
+      "test": "Mobile search reuses original account and menu controls",
+      "ok": true
+    },
+    {
+      "test": "Narrowing desktop creates a visible mobile compose button without reload",
+      "ok": true
+    },
+    {
+      "test": "Returning to desktop restores the approved header and compact rows",
+      "ok": true
+    },
+    {
+      "test": "Mobile compose opens by a real pointer click after resizing",
+      "ok": true
+    },
+    {
+      "test": "Mobile inbox layout fits viewport",
+      "ok": true
+    },
+    {
+      "test": "Mobile account button opens the native account panel",
+      "ok": true
+    },
+    {
+      "test": "Mobile inbox uses a single rounded search bar and full-width mail list",
+      "ok": true
+    },
+    {
+      "test": "Wide mobile drawer keeps its close control visible and focuses the menu",
+      "ok": true
+    },
+    {
+      "test": "Escape closes the drawer and restores inbox focus",
+      "ok": true
+    },
+    {
+      "test": "Tapping outside the drawer restores the inbox",
+      "ok": true
+    },
+    {
+      "test": "Mobile menu actions have aligned labels and a consistent background in dark mode",
+      "ok": true
+    },
+    {
+      "test": "Menu focus preserves the expected palette in dark mode",
+      "ok": true
+    },
+    {
+      "test": "Mobile theme switches to light and closes the menu with current labels",
+      "ok": true
+    },
+    {
+      "test": "Mobile menu actions have aligned labels and a consistent background in light mode",
+      "ok": true
+    },
+    {
+      "test": "Menu focus preserves the expected palette in light mode",
+      "ok": true
+    },
+    {
+      "test": "Mobile theme switches to dark and closes the menu with current labels",
+      "ok": true
+    },
+    {
+      "test": "Mobile help opens after releasing the drawer",
+      "ok": true
+    },
+    {
+      "test": "Mobile navigation menu opens with readable labels",
+      "ok": true
+    },
+    {
+      "test": "Mobile drawer combines account folders and app navigation",
+      "ok": true
+    },
+    {
+      "test": "Selecting a folder closes the drawer and loads its messages",
+      "ok": true
+    },
+    {
+      "test": "Mobile message opens correct content",
+      "ok": true
+    },
+    {
+      "test": "Mobile reply bar uses the selected message",
+      "ok": true
+    },
+    {
+      "test": "Long subjects and addresses wrap on mobile",
+      "ok": true
+    },
+    {
+      "test": "Mobile compose opens empty fields",
+      "ok": true
+    },
+    {
+      "test": "Mobile paperclip opens the original attachment picker",
+      "ok": true
+    },
+    {
+      "test": "Mobile send button works",
+      "ok": true
+    },
+    {
+      "test": "Mobile settings open without a permanent loading layer",
+      "ok": true
+    },
+    {
+      "test": "Mobile settings can return and open another group",
+      "ok": true
+    },
+    {
+      "test": "Mobile contact details open without a loading layer",
+      "ok": true
+    },
+    {
+      "test": "Tablet settings open the selected group immediately",
+      "ok": true
+    },
+    {
+      "test": "Tablet settings replace the previous group content",
+      "ok": true
+    },
+    {
+      "test": "Mobile logout closes the session and returns to login",
+      "ok": true
+    },
+    {
+      "test": "Demo password absent from stored mail state",
+      "ok": true
+    },
+    {
+      "test": "No external requests, real login POST or mail API",
+      "ok": true
+    }
+  ],
+  "missing": [],
+  "errors": [],
+  "unexpectedRequests": []
+}

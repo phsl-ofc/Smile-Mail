@@ -1,0 +1,23 @@
+<template id="sm-mail-top-template">
+	<label class="sm-select-all" title="Selecionar mensagens desta página">
+		<input type="checkbox" aria-label="Selecionar mensagens desta página" />
+	</label>
+	<nav class="sm-mail-categories" aria-label="Pastas de e-mail" hidden>
+		<a class="sm-category sm-category-drafts" data-sm-folder-env="drafts_mailbox" data-sm-folder-names="drafts,draft,rascunhos" href="#" hidden>
+			<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6" /></svg>
+			<span class="sm-category-text"><span class="sm-category-heading">Rascunhos <span class="sm-category-count" hidden></span></span></span>
+		</a>
+		<a class="sm-category sm-category-sent" data-sm-folder-env="sent_mailbox" data-sm-folder-names="sent,sent messages,sent items,enviados,itens enviados,mensagens enviadas" href="#" hidden>
+			<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 3 18 9-18 9 4-9zm4 9h14" /></svg>
+			<span class="sm-category-text"><span class="sm-category-heading">Enviados <span class="sm-category-count" hidden></span></span></span>
+		</a>
+		<a class="sm-category sm-category-junk" data-sm-folder-env="junk_mailbox" data-sm-folder-names="junk,spam,junk e-mail,lixo eletrônico,lixo eletronico" href="#" hidden>
+			<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4v5c0 5-8 9-8 9s-8-4-8-9V7zM12 8v5m0 3v.1" /></svg>
+			<span class="sm-category-text"><span class="sm-category-heading">Spam <span class="sm-category-count" hidden></span></span></span>
+		</a>
+		<a class="sm-category sm-category-trash" data-sm-folder-env="trash_mailbox" data-sm-folder-names="trash,deleted items,deleted messages,lixeira,itens excluídos,itens excluidos" href="#" hidden>
+			<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7" /></svg>
+			<span class="sm-category-text"><span class="sm-category-heading">Lixeira <span class="sm-category-count" hidden></span></span></span>
+		</a>
+	</nav>
+</template>

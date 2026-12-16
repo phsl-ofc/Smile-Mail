@@ -1,0 +1,11 @@
+dist/
+.preview/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+config.inc.php
+*.log
+.DS_Store
+Thumbs.db

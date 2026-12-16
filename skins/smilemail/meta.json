@@ -1,0 +1,18 @@
+{
+  "name": "Smile Mail",
+  "version": "2.1.0",
+  "author": "SmileHost; based on Elastic by Aleksander Machniak and the Roundcube Dev Team",
+  "license": "Creative Commons Attribution-ShareAlike 3.0",
+  "license-url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "extends": "elastic",
+  "config": {
+    "dark_mode_support": true,
+    "embed_css_location": "skins/elastic/styles/embed.min.css",
+    "editor_css_location": "skins/elastic/styles/embed.min.css",
+    "supported_layouts": ["widescreen"]
+  },
+  "meta": {
+    "theme-color": "#f0f4f9",
+    "msapplication-navbutton-color": "#f0f4f9"
+  }
+}

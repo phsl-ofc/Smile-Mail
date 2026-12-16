@@ -1,0 +1,2179 @@
+{
+  "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
+  "date": "2026-12-16T23:18:35.414Z",
+  "passed": true,
+  "checks": [
+    {
+      "page": "index",
+      "width": 1440,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-large",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": false,
+          "bg": "rgb(246, 248, 252)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-sidebar",
+          "w": 256,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-list",
+          "w": 1168,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#messagelist tr:nth-child(4) span.subject a",
+          "ratio": 15.2
+        },
+        {
+          "selector": "#layout-sidebar .folderlist li:not(.selected) a",
+          "ratio": 8.84
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 14.5
+        },
+        {
+          "selector": ".sm-storage-label",
+          "ratio": 9.39
+        }
+      ]
+    },
+    {
+      "page": "message",
+      "width": 1440,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-large",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 224,
+          "bg": "rgb(246, 248, 252)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-content",
+          "w": 1200,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "receivedHtml": 459,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "compose",
+      "width": 1440,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-large",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 224,
+          "bg": "rgb(246, 248, 252)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-sidebar",
+          "w": 396,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-content",
+          "w": 792,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "compose": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".custom-select",
+          "ratio": 16.48
+        },
+        {
+          "selector": ".btn-primary",
+          "ratio": 6.39
+        }
+      ]
+    },
+    {
+      "page": "contacts",
+      "width": 1440,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-large",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 224,
+          "bg": "rgb(246, 248, 252)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-sidebar",
+          "w": 218,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-list",
+          "w": 328,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-content",
+          "w": 654,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "settings",
+      "width": 1440,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-large",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 224,
+          "bg": "rgb(246, 248, 252)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-sidebar",
+          "w": 1200,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-list",
+          "w": 1200,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-content",
+          "w": 1200,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".custom-select",
+          "ratio": 16.48
+        },
+        {
+          "selector": ".btn-primary",
+          "ratio": 6.39
+        }
+      ]
+    },
+    {
+      "page": "login",
+      "width": 1440,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-large",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 1040,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": false,
+      "font": true,
+      "login": "password",
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".btn-primary",
+          "ratio": 6.39
+        },
+        {
+          "selector": "#rcmloginuser",
+          "ratio": 16.48
+        }
+      ]
+    },
+    {
+      "page": "empty",
+      "width": 1440,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-large",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": false,
+          "bg": "rgb(246, 248, 252)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-sidebar",
+          "w": 256,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-list",
+          "w": 1168,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#layout-sidebar .folderlist li:not(.selected) a",
+          "ratio": 8.84
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 14.5
+        },
+        {
+          "selector": ".sm-storage-label",
+          "ratio": 9.39
+        }
+      ]
+    },
+    {
+      "page": "index",
+      "width": 1440,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-large",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": true,
+          "bg": "rgb(31, 31, 31)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-sidebar",
+          "w": 256,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-list",
+          "w": 1168,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#messagelist tr:nth-child(4) span.subject a",
+          "ratio": 11.94
+        },
+        {
+          "selector": "#layout-sidebar .folderlist li:not(.selected) a",
+          "ratio": 9.67
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 10.13
+        },
+        {
+          "selector": ".sm-storage-label",
+          "ratio": 8.42
+        }
+      ]
+    },
+    {
+      "page": "message",
+      "width": 1440,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-large",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 224,
+          "bg": "rgb(31, 31, 31)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-content",
+          "w": 1200,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "receivedHtml": 459,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "compose",
+      "width": 1440,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-large",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 224,
+          "bg": "rgb(31, 31, 31)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-sidebar",
+          "w": 396,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-content",
+          "w": 792,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "compose": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".custom-select",
+          "ratio": 11.18
+        },
+        {
+          "selector": ".btn-primary",
+          "ratio": 7.5
+        }
+      ]
+    },
+    {
+      "page": "contacts",
+      "width": 1440,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-large",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 224,
+          "bg": "rgb(31, 31, 31)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-sidebar",
+          "w": 218,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-list",
+          "w": 328,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-content",
+          "w": 654,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "settings",
+      "width": 1440,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-large",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 224,
+          "bg": "rgb(31, 31, 31)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-sidebar",
+          "w": 1200,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-list",
+          "w": 1200,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-content",
+          "w": 1200,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".custom-select",
+          "ratio": 11.18
+        },
+        {
+          "selector": ".btn-primary",
+          "ratio": 7.5
+        }
+      ]
+    },
+    {
+      "page": "login",
+      "width": 1440,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-large",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 1040,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": false,
+      "font": true,
+      "login": "password",
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".btn-primary",
+          "ratio": 7.5
+        },
+        {
+          "selector": "#rcmloginuser",
+          "ratio": 11.18
+        }
+      ]
+    },
+    {
+      "page": "empty",
+      "width": 1440,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-large",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": true,
+          "bg": "rgb(31, 31, 31)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-sidebar",
+          "w": 256,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-list",
+          "w": 1168,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#layout-sidebar .folderlist li:not(.selected) a",
+          "ratio": 9.67
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 10.13
+        },
+        {
+          "selector": ".sm-storage-label",
+          "ratio": 8.42
+        }
+      ]
+    },
+    {
+      "page": "index",
+      "width": 900,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-normal touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": false,
+          "bg": "rgb(246, 248, 252)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-sidebar",
+          "w": 224,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-list",
+          "w": 660,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#messagelist tr:nth-child(4) span.subject a",
+          "ratio": 15.2
+        },
+        {
+          "selector": "#layout-sidebar .folderlist li:not(.selected) a",
+          "ratio": 8.84
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 14.5
+        },
+        {
+          "selector": ".sm-storage-label",
+          "ratio": 9.39
+        }
+      ]
+    },
+    {
+      "page": "message",
+      "width": 900,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-normal touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 80,
+          "bg": "rgb(246, 248, 252)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-content",
+          "w": 804,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "receivedHtml": 459,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "compose",
+      "width": 900,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-normal touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 80,
+          "bg": "rgb(246, 248, 252)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-sidebar",
+          "w": 264,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-content",
+          "w": 528,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "compose": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".custom-select",
+          "ratio": 16.48
+        },
+        {
+          "selector": ".btn-primary",
+          "ratio": 6.39
+        }
+      ]
+    },
+    {
+      "page": "contacts",
+      "width": 900,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-normal touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 80,
+          "bg": "rgb(246, 248, 252)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-list",
+          "w": 265,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-content",
+          "w": 539,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "settings",
+      "width": 900,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-normal touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 80,
+          "bg": "rgb(246, 248, 252)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-list",
+          "w": 265,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-content",
+          "w": 539,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".custom-select",
+          "ratio": 16.48
+        },
+        {
+          "selector": ".btn-primary",
+          "ratio": 6.39
+        }
+      ]
+    },
+    {
+      "page": "login",
+      "width": 900,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-normal touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 852,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": false,
+      "font": true,
+      "login": "password",
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".btn-primary",
+          "ratio": 6.39
+        },
+        {
+          "selector": "#rcmloginuser",
+          "ratio": 16.48
+        }
+      ]
+    },
+    {
+      "page": "empty",
+      "width": 900,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-normal touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": false,
+          "bg": "rgb(246, 248, 252)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-sidebar",
+          "w": 224,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(31, 31, 31)"
+        },
+        {
+          "id": "layout-list",
+          "w": 660,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#layout-sidebar .folderlist li:not(.selected) a",
+          "ratio": 8.84
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 14.5
+        },
+        {
+          "selector": ".sm-storage-label",
+          "ratio": 9.39
+        }
+      ]
+    },
+    {
+      "page": "index",
+      "width": 900,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-normal touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": true,
+          "bg": "rgb(31, 31, 31)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-sidebar",
+          "w": 224,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-list",
+          "w": 660,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#messagelist tr:nth-child(4) span.subject a",
+          "ratio": 11.94
+        },
+        {
+          "selector": "#layout-sidebar .folderlist li:not(.selected) a",
+          "ratio": 9.67
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 10.13
+        },
+        {
+          "selector": ".sm-storage-label",
+          "ratio": 8.42
+        }
+      ]
+    },
+    {
+      "page": "message",
+      "width": 900,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-normal touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 80,
+          "bg": "rgb(31, 31, 31)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-content",
+          "w": 804,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "receivedHtml": 459,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "compose",
+      "width": 900,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-normal touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 80,
+          "bg": "rgb(31, 31, 31)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-sidebar",
+          "w": 264,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-content",
+          "w": 528,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "compose": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".custom-select",
+          "ratio": 11.18
+        },
+        {
+          "selector": ".btn-primary",
+          "ratio": 7.5
+        }
+      ]
+    },
+    {
+      "page": "contacts",
+      "width": 900,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-normal touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 80,
+          "bg": "rgb(31, 31, 31)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-list",
+          "w": 265,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-content",
+          "w": 539,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "settings",
+      "width": 900,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-normal touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-menu",
+          "w": 80,
+          "bg": "rgb(31, 31, 31)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-list",
+          "w": 265,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-content",
+          "w": 539,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".custom-select",
+          "ratio": 11.18
+        },
+        {
+          "selector": ".btn-primary",
+          "ratio": 7.5
+        }
+      ]
+    },
+    {
+      "page": "login",
+      "width": 900,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-normal touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 852,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": false,
+      "font": true,
+      "login": "password",
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".btn-primary",
+          "ratio": 7.5
+        },
+        {
+          "selector": "#rcmloginuser",
+          "ratio": 11.18
+        }
+      ]
+    },
+    {
+      "page": "empty",
+      "width": 900,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-normal touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": true,
+          "bg": "rgb(31, 31, 31)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-sidebar",
+          "w": 224,
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(227, 227, 227)"
+        },
+        {
+          "id": "layout-list",
+          "w": 660,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#layout-sidebar .folderlist li:not(.selected) a",
+          "ratio": 9.67
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 10.13
+        },
+        {
+          "selector": ".sm-storage-label",
+          "ratio": 8.42
+        }
+      ]
+    },
+    {
+      "page": "index",
+      "width": 390,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": false,
+          "bg": "rgb(246, 248, 252)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 390,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#messagelist tr:nth-child(4) span.subject a",
+          "ratio": 16.48
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 14.5
+        }
+      ]
+    },
+    {
+      "page": "message",
+      "width": 390,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 390,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "receivedHtml": 459,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "compose",
+      "width": 390,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 390,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "compose": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "contacts",
+      "width": 390,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 390,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "settings",
+      "width": 390,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 390,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "login",
+      "width": 390,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 390,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": false,
+      "font": true,
+      "login": "password",
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".btn-primary",
+          "ratio": 6.39
+        },
+        {
+          "selector": "#rcmloginuser",
+          "ratio": 16.48
+        }
+      ]
+    },
+    {
+      "page": "empty",
+      "width": 390,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": false,
+          "bg": "rgb(246, 248, 252)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 390,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 14.5
+        }
+      ]
+    },
+    {
+      "page": "index",
+      "width": 390,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": true,
+          "bg": "rgb(31, 31, 31)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 390,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#messagelist tr:nth-child(4) span.subject a",
+          "ratio": 11.18
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 10.13
+        }
+      ]
+    },
+    {
+      "page": "message",
+      "width": 390,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 390,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "receivedHtml": 459,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "compose",
+      "width": 390,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 390,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "compose": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "contacts",
+      "width": 390,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 390,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "settings",
+      "width": 390,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 390,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "login",
+      "width": 390,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 390,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": false,
+      "font": true,
+      "login": "password",
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".btn-primary",
+          "ratio": 7.5
+        },
+        {
+          "selector": "#rcmloginuser",
+          "ratio": 11.18
+        }
+      ]
+    },
+    {
+      "page": "empty",
+      "width": 390,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": true,
+          "bg": "rgb(31, 31, 31)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 390,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 10.13
+        }
+      ]
+    },
+    {
+      "page": "index",
+      "width": 320,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": false,
+          "bg": "rgb(246, 248, 252)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 320,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#messagelist tr:nth-child(4) span.subject a",
+          "ratio": 16.48
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 14.5
+        }
+      ]
+    },
+    {
+      "page": "message",
+      "width": 320,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 320,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "receivedHtml": 459,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "compose",
+      "width": 320,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 320,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "compose": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "contacts",
+      "width": 320,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 320,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "settings",
+      "width": 320,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 320,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "login",
+      "width": 320,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 320,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": false,
+      "font": true,
+      "login": "password",
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".btn-primary",
+          "ratio": 6.39
+        },
+        {
+          "selector": "#rcmloginuser",
+          "ratio": 16.48
+        }
+      ]
+    },
+    {
+      "page": "empty",
+      "width": 320,
+      "mode": "light",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit layout-phone touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": false,
+          "bg": "rgb(246, 248, 252)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 320,
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(31, 31, 31)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 14.5
+        }
+      ]
+    },
+    {
+      "page": "index",
+      "width": 320,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": true,
+          "bg": "rgb(31, 31, 31)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 320,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#messagelist tr:nth-child(4) span.subject a",
+          "ratio": 11.18
+        },
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 10.13
+        }
+      ]
+    },
+    {
+      "page": "message",
+      "width": 320,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 320,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "receivedHtml": 459,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "compose",
+      "width": 320,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 320,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "compose": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "contacts",
+      "width": 320,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 320,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "settings",
+      "width": 320,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 320,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": []
+    },
+    {
+      "page": "login",
+      "width": 320,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [],
+      "panes": [
+        {
+          "id": "layout-content",
+          "w": 320,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": false,
+      "font": true,
+      "login": "password",
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": ".btn-primary",
+          "ratio": 7.5
+        },
+        {
+          "selector": "#rcmloginuser",
+          "ratio": 11.18
+        }
+      ]
+    },
+    {
+      "page": "empty",
+      "width": 320,
+      "mode": "dark",
+      "ok": true,
+      "ui": true,
+      "classes": "js chrome webkit dark-mode layout-phone touch",
+      "overflow": false,
+      "frames": [
+        {
+          "dark": true,
+          "bg": "rgb(31, 31, 31)"
+        }
+      ],
+      "panes": [
+        {
+          "id": "layout-list",
+          "w": 320,
+          "bg": "rgb(41, 42, 45)",
+          "color": "rgb(227, 227, 227)"
+        }
+      ],
+      "navCompose": null,
+      "toolsFit": true,
+      "brandFit": true,
+      "searchFits": true,
+      "icons": true,
+      "font": true,
+      "mailFooterFits": true,
+      "contrast": [
+        {
+          "selector": "#quicksearchbox",
+          "ratio": 10.13
+        }
+      ]
+    },
+    {
+      "test": "native-quota-footer-updates",
+      "update": true,
+      "preserved": true,
+      "ok": true
+    },
+    {
+      "test": "native-theme/search/dynamic-mail-list",
+      "dark": true,
+      "searchRows": 1,
+      "insertedSize": "14px",
+      "senderInitial": "N",
+      "nativeCookie": true,
+      "cookie": "colorMode=dark",
+      "nativeValue": "dark",
+      "browserDate": "2026-12-16T23:18:34.504Z",
+      "ok": true
+    },
+    {
+      "test": "native-search-input-ID-compatible",
+      "font": "16px",
+      "inside": true,
+      "wrapper": "fixed",
+      "ok": true
+    },
+    {
+      "test": "wide-inbox-compact-rows",
+      "width": 1168,
+      "sidebar": 256,
+      "row": 40,
+      "contentHidden": true,
+      "ok": true
+    },
+    {
+      "test": "navigation-collapse",
+      "width": 80,
+      "ok": true
+    },
+    {
+      "test": "full-width-reading-and-back",
+      "reading": true,
+      "back": true,
+      "ok": true
+    },
+    {
+      "test": "quota-restored-across-mobile-desktop",
+      "mobileQuota": true,
+      "desktopQuota": true,
+      "ok": true
+    }
+  ],
+  "missing": [],
+  "errors": []
+}

@@ -1,0 +1,95 @@
+.sm-mobile-drawer-brand,.sm-mobile-backdrop,.sm-mobile-reading-tools,.sm-mobile-reply-bar,.sm-mobile-compose-tools,.sm-mobile-compose-back,.sm-mobile-unread,.sm-message-snippet{display:none}
+@media(max-width:768px){
+ html:root body.sm-mobile-shell{background:var(--sm-surface)}
+ html:root body.sm-mobile-shell #layout{gap:0;padding:0}
+ html:root body.sm-mobile-shell #layout-menu{display:none!important}
+ html:root body.sm-mobile-shell #layout-list,html:root body.sm-mobile-shell #layout-content{min-width:0!important;max-width:100%!important;margin-left:0;border-radius:0}
+ html:root body.sm-mobile-shell.task-mail.action-none #layout-sidebar{display:none!important}
+ html:root body.sm-mobile-shell.task-mail.action-none #layout-list{flex:1;width:100%!important}
+ html:root body.sm-mobile-shell.task-mail.action-none #layout-list>.searchbar{order:0;flex:0 0 56px;height:56px;min-height:56px;margin:8px 8px 0;padding:0;border:0;border-radius:28px;background:var(--sm-search);box-shadow:none}
+ html:root body.sm-mobile-shell #layout-list>.searchbar form{height:56px}
+ html:root body.sm-mobile-shell #layout-list>.searchbar input{height:56px;margin:0;border:0;border-radius:28px;background:transparent;padding:0 92px 0 60px;font-size:16px;box-shadow:none}
+ html:root body.sm-mobile-shell #layout-list>.searchbar.active input{padding-right:126px}
+ html:root body.sm-mobile-shell #layout-list>.searchbar a.task-menu-button{--sm-icon:url('../images/icons/menu.svg');position:absolute;inset:6px auto auto 4px;display:flex;width:44px;height:44px;min-width:44px;margin:0;padding:0;color:var(--sm-muted)}
+ html:root body.sm-mobile-shell #layout-list>.searchbar a.search,html:root body.sm-mobile-shell #layout-list>.searchbar a.unread{display:none!important}
+ html:root body.sm-mobile-shell #layout-list>.searchbar a.options{top:10px;right:48px;width:36px;height:36px;min-width:36px}
+ html:root body.sm-mobile-shell #layout-list>.searchbar a.reset{top:10px;right:84px}
+ html:root body.sm-mobile-shell #layout-list>.searchbar>.sm-account{position:absolute;inset:6px 4px auto auto;display:flex;align-items:center;justify-content:center;width:44px;min-width:44px;height:44px;min-height:44px;margin:0;padding:4px;border:0;border-radius:50%;background:transparent;box-shadow:none}
+ html:root body.sm-mobile-shell #layout-list>.searchbar .sm-account-avatar{width:32px;height:32px;flex-basis:32px;font-size:15px}
+ html:root body.sm-mobile-shell #messagelist-header{order:1;height:40px;min-height:40px;padding:8px 16px 4px;border:0;background:var(--sm-surface)}
+ html:root body.sm-mobile-shell #messagelist-header>a,html:root body.sm-mobile-shell #messagelist-header>.toolbar{display:none!important}
+ html:root body.sm-mobile-shell #messagelist-header .header-title{display:block!important;position:static;flex:1;width:auto;height:auto;padding:0;margin:0;font-size:11px;font-weight:500;line-height:24px;letter-spacing:.6px;text-align:left;text-transform:uppercase;color:var(--sm-muted)}
+ html:root body.sm-mobile-shell .sm-mail-categories,html:root body.sm-mobile-shell #layout-list>.pagenav{display:none!important}
+ html:root body.sm-mobile-shell #messagelist-content{order:2;padding-bottom:100px}
+ html:root body.sm-mobile-shell #messagelist,html:root body.sm-mobile-shell #messagelist tbody{display:block;width:100%}
+ html:root body.sm-mobile-shell #messagelist tr{position:relative;display:flex;width:100%;min-height:92px;margin:0;border:0}
+ html:root body.sm-mobile-shell #messagelist td{border:0!important}
+ html:root body.sm-mobile-shell #messagelist td.selection,html:root body.sm-mobile-shell #messagelist td.threads{display:none}
+ html:root body.sm-mobile-shell #messagelist td.subject{position:relative;display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:24px 44px;gap:0 8px;flex:1;width:100%!important;min-width:0;height:92px!important;min-height:92px;margin:0;padding:10px 16px 14px 72px!important;white-space:normal;overflow:hidden;background:var(--sm-surface)}
+ html:root body.sm-mobile-shell #messagelist td.subject[data-sm-avatar]:before{left:16px;top:16px;width:40px;height:40px;font-size:18px}
+ html:root body.sm-mobile-shell #messagelist td.subject span.fromto{position:static!important;grid-column:1;grid-row:1;display:block!important;min-width:0;width:auto!important;max-width:none;margin:0;padding:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px;line-height:24px}
+ html:root body.sm-mobile-shell #messagelist td.subject span.date{position:static!important;grid-column:2;grid-row:1;display:block!important;width:auto!important;max-width:none;margin:0;padding:0;white-space:nowrap;font-size:12px;line-height:24px;text-align:right}
+ html:root body.sm-mobile-shell #messagelist td.subject>span.subject{position:static!important;grid-column:1/-1;grid-row:2;display:block!important;width:100%;min-width:0;max-width:none;margin:0;padding:0 52px 0 0!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:22px}
+ html:root body.sm-mobile-shell #messagelist td.subject span.subject a{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--sm-text);font-size:14px;line-height:22px}
+ html:root body.sm-mobile-shell #messagelist tr.unread td.subject span.subject a{font-weight:600}
+ html:root body.sm-mobile-shell #messagelist .sm-message-snippet,html:root body.sm-mobile-shell #messagelist .snippet{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--sm-muted);font-size:14px;font-weight:400;line-height:22px}
+ html:root body.sm-mobile-shell #messagelist td.flags{top:48px;right:10px;height:32px;gap:4px;background:transparent!important}
+ html:root body.sm-mobile-shell #messagelist td.flags .flag{display:flex!important;align-items:center;justify-content:center;width:32px;height:32px;flex:0 0 32px}
+ html:root body.sm-mobile-shell #messagelist td.flags .flag:before{width:24px;height:24px;line-height:24px;font-size:25px}
+ html:root body.sm-mobile-shell #messagelist tr.selected td.subject{background:var(--sm-selected)!important}
+ html:root body.sm-mobile-shell .floating-action-buttons{position:fixed;right:16px;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:100}
+ html:root body.sm-mobile-shell #layout-menu .popover-header{display:flex!important;align-items:center;gap:12px;height:80px;min-height:80px;padding:16px 20px!important;background:var(--sm-nav)!important;border:0}
+ html:root body.sm-mobile-shell #layout-menu .popover-header img{display:block;width:30px!important;height:30px;max-width:30px;max-height:30px;margin:0;padding:0}
+ html:root body.sm-mobile-shell .sm-mobile-drawer-brand{display:block;font-size:22px;font-weight:400;white-space:nowrap;color:var(--sm-nav-text)}
+ html:root body.sm-mobile-shell #layout-menu .popover-header .cancel{display:flex!important;margin-left:auto!important;width:40px;min-width:40px;height:40px}
+ html:root body.sm-mobile-shell.sm-mobile-menu-open #layout-menu{position:fixed!important;inset:0 auto 0 0!important;display:flex!important;flex-direction:column;transform:none!important;width:320px!important;min-width:0;max-width:calc(100vw - 40px)!important;max-height:100dvh;height:100dvh!important;margin:0;padding:0;border:0;border-radius:0 20px 20px 0;background:var(--sm-nav)!important;box-shadow:var(--sm-shadow);z-index:30010;visibility:visible!important;overflow:hidden}
+ html:root body.sm-mobile-shell .sm-mobile-backdrop:not([hidden]){position:fixed;inset:0;display:block;width:100%;height:100dvh;margin:0;padding:0;border:0;border-radius:0;background:#0007;z-index:30000}
+ html:root body.sm-mobile-shell #taskmenu{display:flex;flex-direction:column;flex:1;min-height:0;width:100%;padding:0 12px 16px 0;overflow-y:auto;overscroll-behavior:contain;background:transparent}
+ html:root body.sm-mobile-shell #taskmenu a,html:root body.sm-mobile-shell #taskmenu a.compose{display:flex;align-items:center;justify-content:flex-start;gap:10px;width:100%;height:48px;min-height:48px;margin:0;padding:0 24px;border-radius:0 24px 24px 0;font-size:14px;line-height:24px}
+ html:root body.sm-mobile-shell #taskmenu a .inner{display:block;position:static;width:auto;height:auto;clip:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ html:root body.sm-mobile-shell #taskmenu .action-buttons{padding:0 0 8px}
+ html:root body.sm-mobile-shell.task-mail.action-none #taskmenu .action-buttons,html:root body.sm-mobile-shell.task-mail.action-none #taskmenu>a.mail{display:none}
+ html:root body.sm-mobile-shell #taskmenu #folderlist-content{flex:0 0 auto;min-height:0;width:100%;height:auto;padding:0 0 8px;overflow:visible}
+ html:root body.sm-mobile-shell #taskmenu #folderlist-content .folderlist,html:root body.sm-mobile-shell #taskmenu #folderlist-content .folderlist ul{display:block;float:none;width:100%;margin:0;padding:0;list-style:none}
+ html:root body.sm-mobile-shell #taskmenu #folderlist-content .folderlist li{display:block;float:none;width:100%;height:auto;margin:0;padding:0;border:0}
+ html:root body.sm-mobile-shell #folderlist-content .folderlist li a{display:block;float:none;width:100%;height:48px;min-height:48px;padding:0 52px 0 24px;line-height:48px}
+ html:root body.sm-mobile-shell #folderlist-content .folderlist li a:before{margin-top:14px!important;margin-right:10px!important}
+ html:root body.sm-mobile-shell #taskmenu .special-buttons{display:flex;flex-direction:column;align-items:stretch;flex:none;gap:0;width:100%;margin-top:8px;padding:8px 0 max(8px,env(safe-area-inset-bottom,0px));border-top:1px solid var(--sm-border)!important}
+ html:root body.sm-mobile-shell #taskmenu .special-buttons a{width:100%;min-width:0;height:48px;min-height:48px;padding:0 24px;justify-content:flex-start;border-radius:0 24px 24px 0}
+ html:root body.sm-mobile-shell #taskmenu .special-buttons .inner{position:static;width:auto;height:auto;clip:auto}
+ html:root body.sm-mobile-shell #taskmenu .sm-mobile-unread{--sm-icon:url('../images/icons/mail.svg');display:flex}
+ html:root body.sm-mobile-shell #taskmenu .sm-mobile-unread:before{content:'';display:block;flex:none;width:20px;height:20px;background:currentColor;mask:var(--sm-icon) center/contain no-repeat;-webkit-mask:var(--sm-icon) center/contain no-repeat}
+ html:root body.sm-mobile-shell #sm-account-menu{top:68px;right:8px;width:340px;max-width:calc(100vw - 16px)}
+ html:root body.sm-mobile-shell.task-mail #layout-content>.header{position:relative;display:flex;align-items:center;gap:0;height:56px;min-height:56px;padding:0 8px;background:var(--sm-surface);border:0}
+ html:root body.sm-mobile-shell.task-mail:not(.action-compose) #layout-content>.header>.toolbar:not(.sm-mobile-reading-tools),html:root body.sm-mobile-shell.task-mail:not(.action-compose) #layout-content>.header>.toolbar-menu-button,html:root body.sm-mobile-shell.task-mail:not(.action-compose) #layout-content>.header>.task-menu-button,html:root body.sm-mobile-shell.task-mail:not(.action-compose) #layout-content>.header>.header-title{display:none!important}
+ html:root body.sm-mobile-shell .sm-mobile-reading-tools{display:flex;align-items:center;justify-content:flex-end;gap:4px;flex:1;margin-left:auto}
+ html:root body.sm-mobile-shell .sm-mobile-reading-tools>li{display:flex;height:44px;padding:0;margin:0;border:0;list-style:none}
+ html:root body.sm-mobile-shell .sm-mobile-reading-tools a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0;padding:0;border:0;border-radius:50%;line-height:20px;background:transparent;color:var(--sm-muted)}
+ html:root body.sm-mobile-shell .sm-mobile-reading-tools a:before{float:none;width:20px;height:20px;margin:0;line-height:20px;font-size:20px}
+ html:root body.sm-mobile-shell .sm-mobile-reading-tools a.markmessage:before{--sm-icon:url('../images/icons/mail.svg')}
+ html:root body.sm-mobile-shell .sm-mobile-reading-tools a.toolbar-menu-button:before{--sm-icon:url('../images/icons/more-vertical.svg')}
+ html:root body.sm-mobile-shell .sm-mobile-reading-tools a .inner{position:absolute;width:1px;height:1px;clip:rect(0,0,0,0);overflow:hidden}
+ html:root body.sm-mobile-shell #message-header{padding:16px 16px 12px}
+ html:root body.sm-mobile-shell #message-header .subject{font-size:23px;line-height:30px;margin:0 0 20px;font-weight:400}
+ html:root body.sm-mobile-shell #message-header .contactphoto{width:36px;height:36px;margin-right:12px}
+ html:root body.sm-mobile-shell #message-header .header-summary{margin-top:0;font-size:12px;line-height:19px}
+ html:root body.sm-mobile-shell #message-header .header-summary .from a{font-size:14px}
+ html:root body.sm-mobile-shell .sm-mobile-reply-bar{display:flex;align-items:center;flex-wrap:wrap;order:2;gap:8px;padding:16px 16px calc(24px + env(safe-area-inset-bottom,0px));background:var(--sm-surface)}
+ html:root body.sm-mobile-shell .sm-mobile-reply-bar button{flex:1 1 100px;min-height:44px;margin:0;padding:8px 12px;border:1px solid var(--sm-border);border-radius:24px;background:transparent;color:var(--sm-text);font-size:13px;line-height:20px}
+ html:root body.sm-mobile-shell .sm-mobile-reply-bar button:hover{background:var(--sm-hover)}
+ html:root body.sm-mobile-shell.task-mail.action-compose #layout-content>.header>.task-menu-button,html:root body.sm-mobile-shell.task-mail.action-compose .content-frame-navigation,html:root body.sm-mobile-shell.task-mail.action-compose #compose-content>.formbuttons{display:none!important}
+ html:root body.sm-mobile-shell .sm-mobile-compose-tools{display:flex;align-items:center;gap:0;margin-left:auto}
+ html:root body.sm-mobile-shell .sm-mobile-compose-back,html:root body.sm-mobile-shell .sm-mobile-attach,html:root body.sm-mobile-shell .sm-mobile-compose-tools a.send{display:flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;min-width:44px;height:44px;min-height:44px;margin:0;padding:0;border:0;border-radius:50%;background:transparent;color:var(--sm-muted);box-shadow:none}
+ html:root body.sm-mobile-shell .sm-mobile-compose-back:before,html:root body.sm-mobile-shell .sm-mobile-attach:before{content:'';display:block;width:22px;height:22px;background:currentColor;mask:var(--sm-mobile-icon) center/contain no-repeat;-webkit-mask:var(--sm-mobile-icon) center/contain no-repeat}
+ html:root body.sm-mobile-shell .sm-mobile-compose-back{--sm-mobile-icon:url('../images/icons/back.svg')}
+ html:root body.sm-mobile-shell .sm-mobile-attach{--sm-mobile-icon:url('../images/icons/attach.svg')}
+ html:root body.sm-mobile-shell .sm-mobile-compose-tools a.send:before{float:none;width:22px;height:22px;margin:0;line-height:22px;font-size:22px}
+ html:root body.sm-mobile-shell .sm-mobile-compose-tools a.send:before{content:'';display:block;background:currentColor;mask:url('../images/icons/send.svg') center/contain no-repeat;-webkit-mask:url('../images/icons/send.svg') center/contain no-repeat}
+ html:root body.sm-mobile-shell .sm-mobile-compose-tools a.send .inner{position:absolute;width:1px;height:1px;clip:rect(0,0,0,0);overflow:hidden}
+ html:root body.sm-mobile-shell.task-mail.action-compose #layout-content>.header>.header-title{display:block;flex:1;min-width:0;margin:0;padding:0 8px;font-size:20px;line-height:24px;text-align:left}
+ html:root body.sm-mobile-shell.task-mail.action-compose .sm-mobile-compose-back{order:0}
+ html:root body.sm-mobile-shell.task-mail.action-compose #layout-content>.header>.header-title{order:1}
+ html:root body.sm-mobile-shell.task-mail.action-compose .sm-mobile-compose-tools{order:2}
+ html:root body.sm-mobile-shell.task-mail.action-compose #layout-content>.header>.toolbar-menu-button{order:3}
+ html:root body.sm-mobile-shell.task-mail.action-compose #composebody{min-height:calc(100dvh - 300px)!important;padding:16px;line-height:24px}
+}

@@ -1,0 +1,74 @@
+@supports(mask-image:url("")){
+html:root #taskmenu a.mail,html:root .searchbar a.unread{--sm-icon:url("../images/icons/mail.svg")}
+html:root .action-buttons a.compose,html:root .floating-action-buttons a.compose,html:root .toolbar a.signature{--sm-icon:url("../images/icons/compose.svg")}
+html:root #taskmenu a.contacts{--sm-icon:url("../images/icons/users.svg")}
+html:root #taskmenu a.settings{--sm-icon:url("../images/icons/settings.svg")}
+html:root #taskmenu a.theme.dark{--sm-icon:url("../images/icons/moon.svg")}
+html:root #taskmenu a.theme.light{--sm-icon:url("../images/icons/sun.svg")}
+html:root #taskmenu a.about{--sm-icon:url("../images/icons/help.svg")}
+html:root #taskmenu a.logout{--sm-icon:url("../images/icons/logout.svg")}
+html:root .folderlist li>a,html:root .header a.folders{--sm-icon:url("../images/icons/folder.svg")}
+html:root .folderlist li.inbox>a{--sm-icon:url("../images/icons/inbox.svg")}
+html:root .folderlist li.drafts>a{--sm-icon:url("../images/icons/file.svg")}
+html:root .folderlist li.sent>a,html:root .content-frame-navigation a.send{--sm-icon:url("../images/icons/send.svg")}
+html:root .folderlist li.junk>a{--sm-icon:url("../images/icons/shield.svg")}
+html:root .folderlist li.trash>a,html:root .toolbar a.delete{--sm-icon:url("../images/icons/trash.svg")}
+html:root .folderlist li.archive>a{--sm-icon:url("../images/icons/archive.svg")}
+html:root .toolbar a.reply{--sm-icon:url("../images/icons/reply.svg")}
+html:root .toolbar a.reply.all,html:root .toolbar a.reply-all{--sm-icon:url("../images/icons/reply-all.svg")}
+html:root .toolbar a.forward{--sm-icon:url("../images/icons/forward.svg")}
+html:root .toolbar a.more,html:root .header a.sidebar-menu,html:root .header a.toolbar-menu-button,html:root .header a.toolbar-list-button{--sm-icon:url("../images/icons/more.svg")}
+html:root .toolbar a.markmessage{--sm-icon:url("../images/icons/tag.svg")}
+html:root .toolbar a.save.draft{--sm-icon:url("../images/icons/save.svg")}
+html:root .toolbar a.attach{--sm-icon:url("../images/icons/attach.svg")}
+html:root .toolbar a.options,html:root .searchbar a.options{--sm-icon:url("../images/icons/sliders.svg")}
+html:root .toolbar a.select{--sm-icon:url("../images/icons/select.svg")}
+html:root .header a.refresh{--sm-icon:url("../images/icons/refresh.svg")}
+html:root .header a.task-menu-button{--sm-icon:url("../images/icons/menu.svg")}
+html:root .header a.back-list-button,html:root .header a.back-sidebar-button:not(.folders),html:root .header a.back-content-button{--sm-icon:url("../images/icons/back.svg")}
+html:root .searchbar a.search{--sm-icon:url("../images/icons/search.svg")}
+html:root .searchbar a.reset,html:root #layout-menu .popover-header a.cancel{--sm-icon:url("../images/icons/close.svg")}
+html:root #taskmenu a.mail:before,
+html:root .searchbar a.unread:before,
+html:root .action-buttons a.compose:before,
+html:root .floating-action-buttons a.compose:before,
+html:root .toolbar a.signature:before,
+html:root #taskmenu a.contacts:before,
+html:root #taskmenu a.settings:before,
+html:root #taskmenu a.theme.dark:before,
+html:root #taskmenu a.theme.light:before,
+html:root #taskmenu a.about:before,
+html:root #taskmenu a.logout:before,
+html:root .folderlist li>a:before,
+html:root .header a.folders:before,
+html:root .folderlist li.inbox>a:before,
+html:root .folderlist li.drafts>a:before,
+html:root .folderlist li.sent>a:before,
+html:root .content-frame-navigation a.send:before,
+html:root .folderlist li.junk>a:before,
+html:root .folderlist li.trash>a:before,
+html:root .toolbar a.delete:before,
+html:root .folderlist li.archive>a:before,
+html:root .toolbar a.reply:before,
+html:root .toolbar a.reply.all:before,
+html:root .toolbar a.reply-all:before,
+html:root .toolbar a.forward:before,
+html:root .toolbar a.more:before,
+html:root .header a.sidebar-menu:before,
+html:root .header a.toolbar-menu-button:before,
+html:root .header a.toolbar-list-button:before,
+html:root .toolbar a.markmessage:before,
+html:root .toolbar a.save.draft:before,
+html:root .toolbar a.attach:before,
+html:root .toolbar a.options:before,
+html:root .searchbar a.options:before,
+html:root .toolbar a.select:before,
+html:root .header a.refresh:before,
+html:root .header a.task-menu-button:before,
+html:root .header a.back-list-button:before,
+html:root .header a.back-sidebar-button:not(.folders):before,
+html:root .header a.back-content-button:before,
+html:root .searchbar a.search:before,
+html:root .searchbar a.reset:before,
+html:root #layout-menu .popover-header a.cancel:before{content:"";display:inline-block;float:none;background:currentColor;-webkit-mask:var(--sm-icon) center/contain no-repeat;mask:var(--sm-icon) center/contain no-repeat;width:20px!important;height:20px!important;min-width:20px;flex-shrink:0;vertical-align:middle}
+}

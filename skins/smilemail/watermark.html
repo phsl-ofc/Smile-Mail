@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smile Mail</title>
+  <link rel="stylesheet" href="styles/smilemail.css">
+  <style>
+    html,body{height:100%;margin:0;overflow:hidden}
+    body{display:grid;place-items:center;background:var(--sm-surface);text-align:center}
+    main{padding:32px;max-width:340px}
+    .symbol{margin:0 auto 20px;color:var(--sm-muted)}
+    .symbol svg{width:48px;height:48px}
+    h1{font-size:17px;font-weight:600;letter-spacing:0;margin:0 0 10px;color:var(--sm-text)}
+    p{color:var(--sm-muted);font-size:14px;line-height:1.6;margin:0}
+  </style>
+  <script>
+    (() => {
+      function sync() {
+        let dark = false;
+        let language = navigator.language || 'en';
+        let direction = 'ltr';
+        try {
+          if (parent !== window) {language = parent.document.documentElement.lang || language; direction = parent.document.documentElement.dir || direction;}
+          dark = parent !== window ? parent.document.documentElement.classList.contains('dark-mode')
+            : document.cookie.includes('colorMode=dark') || (!document.cookie.includes('colorMode=light') && matchMedia('(prefers-color-scheme: dark)').matches);
+        } catch (_) { dark = matchMedia('(prefers-color-scheme: dark)').matches; }
+        document.documentElement.classList.toggle('dark-mode', dark);
+        document.documentElement.lang = language;
+        document.documentElement.dir = direction;
+        const portuguese = language.toLowerCase().startsWith('pt');
+        const title = document.querySelector('main h1');
+        const description = document.querySelector('main p');
+        if (title) title.textContent = portuguese ? 'Nenhuma mensagem selecionada' : 'No message selected';
+        if (description) description.textContent = portuguese ? 'Selecione uma mensagem para ler.' : 'Select a message to read.';
+      }
+      sync();
+      document.addEventListener('DOMContentLoaded', sync, {once:true});
+      try { if (parent !== window) new MutationObserver(sync).observe(parent.document.documentElement, {attributes:true,attributeFilter:['class','lang','dir']}); } catch (_) {}
+    })();
+  </script>
+</head>
+<body><main><div class="symbol"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="10" width="38" height="28" rx="3"/><path d="m6 12 18 15 18-15"/></svg></div><h1>Nenhuma mensagem selecionada</h1><p>Selecione uma mensagem para ler.</p></main></body>
+</html>

@@ -1,0 +1,46 @@
+{
+  "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
+  "date": "2026-12-16T23:17:54.337Z",
+  "passed": true,
+  "checks": [
+    {
+      "test": "Tag-like sender names remain literal text",
+      "ok": true
+    },
+    {
+      "test": "Account names never become HTML",
+      "ok": true
+    },
+    {
+      "test": "Attachment names remain text and download IDs stay native",
+      "ok": true
+    },
+    {
+      "test": "Native spoofed-sender warning is visible and accessible",
+      "ok": true
+    },
+    {
+      "test": "HTML mail on a light background keeps dark readable text in dark mode",
+      "ok": true
+    },
+    {
+      "test": "HTML mail preserves paragraph spacing and list bullets",
+      "ok": true
+    },
+    {
+      "test": "Plugin taskbar entries remain visible in desktop navigation",
+      "ok": true
+    },
+    {
+      "test": "Plugin taskbar entries remain accessible in mobile drawer",
+      "ok": true
+    },
+    {
+      "test": "No leaked data or external requests",
+      "ok": true
+    }
+  ],
+  "missing": [],
+  "errors": [],
+  "unexpectedRequests": []
+}

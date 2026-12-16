@@ -1,0 +1,21 @@
+{
+  "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
+  "date": "2026-12-16T23:27:24.438Z",
+  "passed": true,
+  "checks": [
+    {
+      "test": "Native HTML toggle activates a new empty message",
+      "ok": true
+    },
+    {
+      "test": "Native editor returns to plain text",
+      "ok": true
+    },
+    {
+      "test": "Native HTML toggle also works on mobile",
+      "ok": true
+    }
+  ],
+  "missing": [],
+  "errors": []
+}
