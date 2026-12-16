@@ -6,6 +6,7 @@ import sys
 import zipfile
 
 root = Path(__file__).resolve().parent.parent
+version = json.loads((root / 'skins/smilemail/meta.json').read_text(encoding='utf-8'))['version']
 subprocess.run([sys.executable, str(root / 'tools/check.py')], check=True)
 out = root / 'dist'
 out.mkdir(exist_ok=True)
@@ -24,7 +25,7 @@ with zipfile.ZipFile(archive, 'w', compression=zipfile.ZIP_DEFLATED, compresslev
     entry.compress_type = zipfile.ZIP_DEFLATED
     entry.create_system = 3
     entry.external_attr = 0o100644 << 16
-    output.writestr(entry, '''# Smile Mail 2.1.0
+    output.writestr(entry, f'''# Smile Mail {version}
 
 A Gmail-inspired theme for Roundcube 1.7.x. Keep the bundled Elastic skin installed.
 

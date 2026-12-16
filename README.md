@@ -31,7 +31,7 @@ These are real renders of the theme in a **static interactive model**, with Engl
 - A wide inbox with a collapsible folder sidebar, compact message rows, checkboxes, stars and native pagination.
 - Clear read and unread states, including a distinct surface, sender underline and side indicator in dark mode.
 - Quick settings for default, comfortable or compact density, light/dark appearance, and access to Roundcube settings.
-- Existing Drafts, Sent, Spam and Trash mailboxes as top shortcuts. Missing mailboxes are hidden; the theme never creates folders or classifies your mail.
+- Inbox as the first top shortcut, in the position of Gmail's Primary tab, followed by existing Drafts, Sent, Spam and Trash mailboxes. Shortcuts show the active mailbox and native unread count. Missing mailboxes are hidden; the theme never creates folders or classifies your mail.
 - An Android-style mobile search bar, folder drawer, floating Compose button and touch-sized reading and send controls.
 - Attachment cards below the message, with the original Roundcube open/download actions.
 - Reply, Reply all and Forward buttons below the message.

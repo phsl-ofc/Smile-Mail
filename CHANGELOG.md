@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.1 — 2026-12-16
+
+- Added Inbox as the first mailbox tab, in the position of Gmail's Primary tab, with native INBOX navigation, active state and unread count.
+- Kept the complete Inbox label readable alongside the other folder shortcuts.
+- Added regressions for the first tab, unread count, active state and returning from another folder.
+
 ## 2.1.0 — 2026-12-16
 
 - Added desktop quick settings for density, native light/dark appearance and full settings access.

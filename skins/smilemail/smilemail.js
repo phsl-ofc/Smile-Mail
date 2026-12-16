@@ -156,7 +156,7 @@
 
       const categories = topTemplate.content.querySelector('.sm-mail-categories').cloneNode(true);
       categories.setAttribute('aria-label', text('Mail folders', 'Pastas de e-mail'));
-      const folderLabels = {drafts:['Drafts','Rascunhos'], sent:['Sent','Enviados'], junk:['Spam','Spam'], trash:['Trash','Lixeira']};
+      const folderLabels = {inbox:['Inbox','Caixa de entrada'], drafts:['Drafts','Rascunhos'], sent:['Sent','Enviados'], junk:['Spam','Spam'], trash:['Trash','Lixeira']};
       Object.entries(folderLabels).forEach(([kind, names]) => {
         const heading = categories.querySelector('.sm-category-' + kind + ' .sm-category-heading');
         if (heading) heading.firstChild.textContent = text(...names) + ' ';
@@ -173,7 +173,7 @@
         const found = [];
         categories.querySelectorAll('.sm-category').forEach(link => {
           const names = link.dataset.smFolderNames.split(',').map(normalize);
-          const configured = env[link.dataset.smFolderEnv];
+          const configured = link.dataset.smFolderId || env[link.dataset.smFolderEnv];
           const kind = link.dataset.smFolderEnv.replace('_mailbox', '');
           const entry = available.find(([id]) => id === configured)
             || available.find(([, box]) => String(box.class || '').split(/\s+/).includes(kind))

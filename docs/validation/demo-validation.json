@@ -1,6 +1,6 @@
 {
   "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
-  "date": "2026-12-16T23:30:50.606Z",
+  "date": "2026-12-16T23:38:47.159Z",
   "passed": true,
   "checks": [
     {
@@ -12,7 +12,15 @@
       "ok": true
     },
     {
-      "test": "Inbox header has one live native pagination and four folder shortcuts",
+      "test": "Inbox header has one live native pagination and five folder shortcuts",
+      "ok": true
+    },
+    {
+      "test": "Inbox is the first active shortcut and uses the native unread count",
+      "ok": true
+    },
+    {
+      "test": "Inbox shortcut keeps the canonical INBOX instead of similarly named folders",
       "ok": true
     },
     {
@@ -29,6 +37,14 @@
     },
     {
       "test": "Draft shortcut opens saved drafts and matches sidebar count",
+      "ok": true
+    },
+    {
+      "test": "Inbox shortcut stops being active when another folder opens",
+      "ok": true
+    },
+    {
+      "test": "Inbox shortcut returns to the same mailbox as the sidebar",
       "ok": true
     },
     {
