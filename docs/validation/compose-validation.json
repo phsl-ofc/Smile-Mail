@@ -1,0 +1,93 @@
+{
+  "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
+  "date": "2026-12-17T01:59:26.330Z",
+  "passed": true,
+  "checks": [
+    {
+      "test": "Native compose dispatch keeps reply UID, mailbox and reply-all parameters in a same-origin frame",
+      "ok": true
+    },
+    {
+      "test": "Window controls use distinct minimize, expand and close icons",
+      "ok": true
+    },
+    {
+      "test": "Actual native TinyMCE activates inside the floating composer",
+      "ok": true
+    },
+    {
+      "test": "Native plain text conversion control still works in the frame",
+      "ok": true
+    },
+    {
+      "test": "Elastic keeps MDN and DSN inside the serialized native compose form",
+      "ok": true
+    },
+    {
+      "test": "Subject is rendered as literal text in the window header",
+      "ok": true
+    },
+    {
+      "test": "Closing requests native draft saving and keeps the editor until acknowledgement",
+      "ok": true
+    },
+    {
+      "test": "An error does not close the composer or remove its draft",
+      "ok": true
+    },
+    {
+      "test": "An old draft acknowledgement cannot close newer edits",
+      "ok": true
+    },
+    {
+      "test": "Minimize and restore retain the same native editor",
+      "ok": true
+    },
+    {
+      "test": "Changing appearance updates the open composer without reloading",
+      "ok": true
+    },
+    {
+      "test": "Open composer stays in viewport at 1440 pixels",
+      "ok": true
+    },
+    {
+      "test": "Send and attachment controls remain visible at 1440 pixels",
+      "ok": true
+    },
+    {
+      "test": "Open composer stays in viewport at 900 pixels",
+      "ok": true
+    },
+    {
+      "test": "Send and attachment controls remain visible at 900 pixels",
+      "ok": true
+    },
+    {
+      "test": "Open composer stays in viewport at 390 pixels",
+      "ok": true
+    },
+    {
+      "test": "Send and attachment controls remain visible at 390 pixels",
+      "ok": true
+    },
+    {
+      "test": "Composer closes only after the current draft is acknowledged",
+      "ok": true
+    },
+    {
+      "test": "A sent-copy storage error keeps native recovery available",
+      "ok": true
+    },
+    {
+      "test": "Native send success closes only the composer and preserves the current page",
+      "ok": true
+    },
+    {
+      "test": "External compose URLs are rejected",
+      "ok": true
+    }
+  ],
+  "missing": [],
+  "errors": []
+}

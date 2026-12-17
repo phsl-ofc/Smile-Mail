@@ -1,0 +1,53 @@
+{
+  "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
+  "date": "2026-12-17T01:58:56.402Z",
+  "passed": true,
+  "checks": [
+    {
+      "test": "Signature button automatically activates native HTML for a signature image",
+      "ok": true
+    },
+    {
+      "test": "Image signature uses its original local image and renders",
+      "ok": true
+    },
+    {
+      "test": "Repeated insertion updates one native signature without duplicates",
+      "ok": true
+    },
+    {
+      "test": "Signature follows the selected sender identity",
+      "ok": true
+    },
+    {
+      "test": "Text-only signature keeps plain-text composition and the existing message",
+      "ok": true
+    },
+    {
+      "test": "Failed native conversion keeps the original message and plain-text MIME flag",
+      "ok": true
+    },
+    {
+      "test": "Retry preserves typed text as text and inserts the image through the native signature handler",
+      "ok": true
+    },
+    {
+      "test": "Format conversion retains the native confirmation",
+      "ok": true
+    },
+    {
+      "test": "Declining conversion leaves the original draft and editor intact",
+      "ok": true
+    },
+    {
+      "test": "Mobile also inserts an image-only signature in native HTML mode",
+      "ok": true
+    },
+    {
+      "test": "Only the two simulated native text conversion requests were posted",
+      "ok": true
+    }
+  ],
+  "missing": [],
+  "errors": []
+}

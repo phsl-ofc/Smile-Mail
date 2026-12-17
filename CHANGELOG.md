@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.2.0 — 2026-12-16
+
+- Added a desktop compose window inside the current page for new mail, replies, forwards and existing drafts, using the native Roundcube form and editor.
+- Added minimize, expand, subject-aware window titles and appearance synchronization without reloading the editor.
+- Kept native attachments, compose options and serialized MDN/DSN fields in the same document as the form.
+- Save and close waits for a successful native draft acknowledgement. Save failures and newer edits keep the composer open; native sent-copy recovery remains available.
+- Preserved full-page mobile compose and kept an already-open desktop draft usable when the viewport narrows.
+- Added native editor and draft-lifecycle regression checks and updated the English compose example.
+- The signature button now activates the native HTML editor when the selected identity has an image signature, preserving typed content and the existing signature container. Conversion failure restores the plain-text format flag and allows retry; text-only signatures retain their original format.
+
 ## 2.1.1 — 2026-12-16
 
 - Added Inbox as the first mailbox tab, in the position of Gmail's Primary tab, with native INBOX navigation, active state and unread count.

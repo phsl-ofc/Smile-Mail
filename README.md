@@ -4,6 +4,10 @@ A **Gmail-inspired theme for Roundcube 1.7.x**, with light and dark appearance a
 
 Smile Mail extends Roundcube's Elastic skin. Your existing Roundcube installation handles your mailbox, authentication and message delivery.
 
+On desktop, **Compose** opens a window inside the current page, keeping your inbox or message visible. Minimize or expand it without losing the editor. **Save and close** waits for Roundcube to confirm draft storage. One composer is open at a time; finish or save it before starting another. Phones retain full-screen composition.
+
+The **Signature** button activates Roundcube's HTML editor when the selected sender's saved signature includes an image. Existing text uses the native conversion, including its confirmation; the native signature handler keeps one signature container. Configure the image in your Roundcube identity's HTML signature. Text-only signatures keep their current format.
+
 ![Smile Mail inbox in light mode](docs/examples/inbox-light.png)
 
 ## Screens
@@ -65,6 +69,7 @@ roundcube/
       meta.json
       smilemail.js
       smilemail-mobile.js
+      smilemail-compose.js
       styles/
       templates/
 ```

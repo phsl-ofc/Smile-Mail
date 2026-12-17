@@ -2,7 +2,7 @@
   'use strict';
   const text = window.smilemailText || ((english, portuguese) => document.documentElement.lang.startsWith('pt') ? portuguese : english);
   function init() {
-    if (document.documentElement.classList.contains('iframe') || document.body.classList.contains('task-login')) return;
+    if (document.documentElement.matches('.iframe,.sm-compose-embedded') || document.body.classList.contains('task-login')) return;
     const media = matchMedia('(max-width:768px)');
     const body = document.body;
     const menu = document.querySelector('#layout-menu');

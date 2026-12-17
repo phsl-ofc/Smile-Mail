@@ -34,6 +34,16 @@
       "ok": true
     },
     {
+      "asset": "/smilemail-compose.js",
+      "resolved": "skins/smilemail/smilemail-compose.js",
+      "ok": true
+    },
+    {
+      "asset": "/styles/compose.css",
+      "resolved": "skins/smilemail/styles/compose.css",
+      "ok": true
+    },
+    {
       "asset": "/styles/mobile.css",
       "resolved": "skins/smilemail/styles/mobile.css",
       "ok": true

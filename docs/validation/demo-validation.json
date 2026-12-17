@@ -1,6 +1,6 @@
 {
   "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
-  "date": "2026-12-16T23:38:47.159Z",
+  "date": "2026-12-17T01:59:16.324Z",
   "passed": true,
   "checks": [
     {
@@ -144,7 +144,27 @@
       "ok": true
     },
     {
+      "test": "Desktop reply opens inside the current page with recipients intact",
+      "ok": true
+    },
+    {
+      "test": "Window title uses subject as literal text",
+      "ok": true
+    },
+    {
       "test": "Attachment metadata displayed",
+      "ok": true
+    },
+    {
+      "test": "Minimize retains the live message and attachments",
+      "ok": true
+    },
+    {
+      "test": "Expand preserves the editor without navigating",
+      "ok": true
+    },
+    {
+      "test": "Native compose options remain accessible",
       "ok": true
     },
     {
@@ -161,6 +181,10 @@
     },
     {
       "test": "Simulated send creates Sent item and removes draft",
+      "ok": true
+    },
+    {
+      "test": "Sending preserves the current mailbox",
       "ok": true
     },
     {
