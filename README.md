@@ -22,9 +22,9 @@ These are real renders of the theme in a **static interactive model**, with Engl
 | --- | --- |
 | ![Sign in](docs/examples/login.png) | ![Message and attachments](docs/examples/message.png) |
 
-| Compose | Quick settings |
+| Compose inside the inbox | Quick settings |
 | --- | --- |
-| ![Compose](docs/examples/compose.png) | ![Quick settings](docs/examples/quick-settings.png) |
+| ![Compose window inside the inbox](docs/examples/compose-window.png) | ![Quick settings](docs/examples/quick-settings.png) |
 
 | Mobile inbox | Mobile dark mode |
 | --- | --- |
