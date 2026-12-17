@@ -3,6 +3,11 @@
   let embedded = false;
   try { embedded = window.parent !== window && window.frameElement?.classList.contains('sm-compose-iframe'); } catch (_) {}
   if (embedded) document.documentElement.classList.add('sm-compose-embedded');
+  if (embedded && window.rcmail) rcmail.addEventListener('editor-init', event => {
+    event.config.plugins = String(event.config.plugins || '').split(/\s+/).filter(plugin => plugin !== 'autoresize').join(' ');
+    event.config.min_height = 160;
+    event.config.resize = false;
+  });
   const text = (en, pt) => document.documentElement.lang.toLowerCase().startsWith('pt') ? pt : en;
   function signatureImages() {
     let pending = null, timer;
@@ -164,9 +169,16 @@
           const syncTitle = () => { title.textContent = subject?.value.trim() || text('New message', 'Nova mensagem'); };
           subject?.addEventListener('input', syncTitle); syncTitle();
           const footer = doc.querySelector('.content-frame-navigation'), toolbar = doc.querySelector('#messagetoolbar,#toolbar-menu');
+          const send = doc.querySelector('#compose-content>.formbuttons .send');
+          if (send && footer) footer.querySelector('.buttons')?.replaceChildren(send);
           if (toolbar && footer) {
-            toolbar.className = 'sm-compose-tools toolbar menu'; toolbar.removeAttribute('aria-hidden'); toolbar.setAttribute('role', 'toolbar');
-            footer.append(toolbar);
+            const tools = doc.createElement('div'); tools.className = 'sm-compose-tools toolbar menu'; tools.setAttribute('role', 'toolbar');
+            for (const item of [...toolbar.children]) {
+              if (item.tagName === 'LI') tools.append(...item.childNodes);
+              else tools.append(item);
+            }
+            tools.querySelectorAll('a.attach').forEach(link => { link.removeAttribute('data-hidden'); link.classList.remove('hidden-small','hidden-phone'); });
+            footer.append(tools); toolbar.remove();
           }
           const attachments = doc.querySelector('#compose-attachments');
           if (attachments) doc.querySelector('#layout-content')?.insertBefore(attachments, footer);

@@ -1,0 +1,185 @@
+{
+  "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
+  "date": "2026-12-17T02:41:22.554Z",
+  "passed": true,
+  "checks": [
+    {
+      "test": "One pointer click opens the message through native preview",
+      "ok": true
+    },
+    {
+      "test": "Click does not navigate the mailbox page",
+      "ok": true
+    },
+    {
+      "test": "Checkbox and star do not open messages",
+      "ok": true
+    },
+    {
+      "test": "Ctrl-click preserves selection behavior instead of opening",
+      "ok": true
+    },
+    {
+      "test": "Subject links also open with one click in the native reading frame",
+      "ok": true
+    },
+    {
+      "test": "Reading presentation follows frame navigation instead of its original src attribute",
+      "ok": true
+    },
+    {
+      "test": "One click on a draft opens native compose with its original UID",
+      "ok": true
+    },
+    {
+      "test": "Native star changes icon and accessible state",
+      "ok": true
+    },
+    {
+      "test": "Star sends the native mark request with UID and CSRF token",
+      "ok": true
+    },
+    {
+      "test": "Flagged state survives a list reload from the simulated server",
+      "ok": true
+    },
+    {
+      "test": "Native star toggles off in dark mode",
+      "ok": true
+    },
+    {
+      "test": "Space toggles the original native star without selecting a row",
+      "ok": true
+    },
+    {
+      "test": "Starring does not open the reading frame",
+      "ok": true
+    },
+    {
+      "test": "Selection action bar is initially hidden",
+      "ok": true
+    },
+    {
+      "test": "Selecting one exposes six working action buttons",
+      "ok": true
+    },
+    {
+      "test": "Select all uses the native selection and checked state",
+      "ok": true
+    },
+    {
+      "test": "Deselect all restores normal list controls",
+      "ok": true
+    },
+    {
+      "test": "Mark read applies to both selected UIDs through native POST",
+      "ok": true
+    },
+    {
+      "test": "More opens the native message menu beside the action",
+      "ok": true
+    },
+    {
+      "test": "Native More menu action preserves the selected UIDs",
+      "ok": true
+    },
+    {
+      "test": "Move opens the native folder selector",
+      "ok": true
+    },
+    {
+      "test": "Move action sends the configured destination and selected UID",
+      "ok": true
+    },
+    {
+      "test": "archive uses native move/delete for both selected UIDs",
+      "ok": true
+    },
+    {
+      "test": "junk uses native move/delete for both selected UIDs",
+      "ok": true
+    },
+    {
+      "test": "delete uses native move/delete for both selected UIDs",
+      "ok": true
+    },
+    {
+      "test": "Unavailable archive and spam destinations are hidden",
+      "ok": true
+    },
+    {
+      "test": "Installed plugin commands take precedence over simple folder moves",
+      "ok": true
+    },
+    {
+      "test": "One native subject click also opens without a preview frame",
+      "ok": true
+    },
+    {
+      "test": "Selection controls fit 1440px light",
+      "ok": true
+    },
+    {
+      "test": "Native star hit area works at 1440px light",
+      "ok": true
+    },
+    {
+      "test": "Selection controls fit 1440px dark",
+      "ok": true
+    },
+    {
+      "test": "Native star hit area works at 1440px dark",
+      "ok": true
+    },
+    {
+      "test": "Selection controls fit 900px light",
+      "ok": true
+    },
+    {
+      "test": "Native star hit area works at 900px light",
+      "ok": true
+    },
+    {
+      "test": "Selection controls fit 900px dark",
+      "ok": true
+    },
+    {
+      "test": "Native star hit area works at 900px dark",
+      "ok": true
+    },
+    {
+      "test": "Selection controls fit 390px light",
+      "ok": true
+    },
+    {
+      "test": "Native star hit area works at 390px light",
+      "ok": true
+    },
+    {
+      "test": "Selection controls fit 390px dark",
+      "ok": true
+    },
+    {
+      "test": "Native star hit area works at 390px dark",
+      "ok": true
+    },
+    {
+      "test": "Selection controls fit 320px light",
+      "ok": true
+    },
+    {
+      "test": "Native star hit area works at 320px light",
+      "ok": true
+    },
+    {
+      "test": "Selection controls fit 320px dark",
+      "ok": true
+    },
+    {
+      "test": "Native star hit area works at 320px dark",
+      "ok": true
+    }
+  ],
+  "missing": [],
+  "errors": []
+}

@@ -1,6 +1,6 @@
 {
   "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
-  "date": "2026-12-17T00:00:49.534Z",
+  "date": "2026-12-17T02:39:39.558Z",
   "passed": true,
   "checks": [
     {
@@ -2138,7 +2138,7 @@
       "nativeCookie": true,
       "cookie": "colorMode=dark",
       "nativeValue": "dark",
-      "browserDate": "2026-12-17T00:00:48.593Z",
+      "browserDate": "2026-12-17T02:39:38.706Z",
       "ok": true
     },
     {

@@ -1,0 +1,77 @@
+{
+  "reference": "Roundcube Elastic 1.7.7 browser components, static fictional fixtures; no mail server",
+  "date": "2026-12-17T02:41:56.925Z",
+  "passed": true,
+  "checks": [
+    {
+      "test": "Native template subject label stays on one line",
+      "ok": true
+    },
+    {
+      "test": "Original send control is the only visible send control",
+      "ok": true
+    },
+    {
+      "test": "Draft action appears only once after native cloning",
+      "ok": true
+    },
+    {
+      "test": "Empty native plain editor has no outer scroll overflow",
+      "ok": true
+    },
+    {
+      "test": "Native TinyMCE fits available compose space",
+      "ok": true
+    },
+    {
+      "test": "Real pointer click on Attach opens the native file chooser",
+      "ok": true
+    },
+    {
+      "test": "Native AJAX upload updates the original attachment list",
+      "ok": true
+    },
+    {
+      "test": "Native Send serializes recipients, text, CSRF and uploaded attachment ID",
+      "ok": true
+    },
+    {
+      "test": "Native controls stay in bounds at 1440x900, light",
+      "ok": true
+    },
+    {
+      "test": "Native controls stay in bounds at 900x700, light",
+      "ok": true
+    },
+    {
+      "test": "Native controls stay in bounds at 390x844, light",
+      "ok": true
+    },
+    {
+      "test": "Native controls stay in bounds at 844x390, light",
+      "ok": true
+    },
+    {
+      "test": "Native controls stay in bounds at 1440x900, dark",
+      "ok": true
+    },
+    {
+      "test": "Native controls stay in bounds at 900x700, dark",
+      "ok": true
+    },
+    {
+      "test": "Native controls stay in bounds at 390x844, dark",
+      "ok": true
+    },
+    {
+      "test": "Native controls stay in bounds at 844x390, dark",
+      "ok": true
+    },
+    {
+      "test": "Only the simulated native attachment endpoint received a POST",
+      "ok": true
+    }
+  ],
+  "missing": [],
+  "errors": []
+}

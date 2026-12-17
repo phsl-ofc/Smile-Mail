@@ -2,7 +2,7 @@
 
 ## Update an existing Smile Mail installation
 
-The [updater](../tools/update-directadmin.py) targets Smile Mail **2.2.0** on Roundcube **1.7.x**. It requires root access and Python 3. It resolves the DirectAdmin `public_html` symlink, verifies the release ZIP against its pinned SHA-256 and backs up both existing theme directories under `/root/smilemail-backup-*` before replacing them. It prepares both copies before the swap and attempts rollback if a swap fails.
+The [updater](../tools/update-directadmin.py) targets Smile Mail **2.2.1** on Roundcube **1.7.x**. It requires root access and Python 3. It resolves the DirectAdmin `public_html` symlink, verifies the release ZIP against its pinned SHA-256 and backs up both existing theme directories under `/root/smilemail-backup-*` before replacing them. It prepares both copies before the swap and attempts rollback if a swap fails.
 
 The active theme and CustomBuild's `custom/roundcube/skins/smilemail` are updated. Existing configuration files, mail data and user preferences remain in place. Locally edited theme files are replaced; their previous copies remain in the backup. No mail services are restarted.
 

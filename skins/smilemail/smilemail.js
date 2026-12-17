@@ -48,6 +48,23 @@
       const desktopSelection = matchMedia('(min-width:769px)');
       const showSelection = () => messageList.classList.toggle('withselection', desktopSelection.matches);
       showSelection(); desktopSelection.addEventListener('change', showSelection);
+      messageList.addEventListener('click', event => {
+        const list = window.rcmail?.message_list;
+        const subjectLink = event.target.closest('td.subject .subject a');
+        if (!list || rcmail.busy || list.drag_active || event.defaultPrevented && !subjectLink || event.button > 0 || event.detail > 1 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        if (event.target.closest('input,button,label,select,textarea,.selection,.threads,.flags,.flag,.attachment,.status,.expando')) return;
+        if (event.target.closest('a') && !event.target.closest('td.subject .subject')) return;
+        const row = event.target.closest('tr');
+        const uid = row && (row.uid || list.get_row_uid(row));
+        if (!uid || !list.rows[uid]) return;
+        event.preventDefault();
+        clearTimeout(rcmail.preview_timer);
+        if (String(list.get_single_selection()) !== String(uid)) list.select_row(uid);
+        clearTimeout(rcmail.preview_timer);
+        const mailbox = rcmail.get_message_mailbox(uid);
+        if (mailbox === rcmail.env.drafts_mailbox) rcmail.open_compose_step({_draft_uid:uid, _mbox:mailbox});
+        else rcmail.show_message(uid, false, !!rcmail.env.contentframe);
+      }, true);
       const senderInitials = () => messageList.querySelectorAll('td.subject').forEach(cell => {
         const sender = cell.querySelector('.fromto')?.textContent.trim();
         if (!sender) return;
@@ -56,6 +73,16 @@
       });
       senderInitials();
       new MutationObserver(senderInitials).observe(messageList, {childList:true, subtree:true});
+      const labelStars = () => messageList.querySelectorAll('[id^="flagicn"]').forEach(icon => {
+        icon.setAttribute('role', 'button'); icon.tabIndex = 0;
+        icon.setAttribute('aria-pressed', String(icon.classList.contains('flagged')));
+      });
+      labelStars();
+      new MutationObserver(labelStars).observe(messageList, {childList:true, subtree:true, attributes:true, attributeFilter:['class']});
+      messageList.addEventListener('keydown', event => {
+        const icon = event.target.closest('[id^="flagicn"]');
+        if (icon && (event.key === 'Enter' || event.key === ' ')) {event.preventDefault(); event.stopPropagation(); icon.click();}
+      });
     }
     const menu = document.querySelector('#taskmenu');
     const folders = document.querySelector('body.task-mail.action-none #folderlist-content');
@@ -130,6 +157,55 @@
           item.append(refresh); selectMenu.closest('li').after(item);
         } else selectMenu.after(refresh);
       }
+      const actions = topTemplate.content.querySelector('.sm-selection-actions').cloneNode(true);
+      actions.setAttribute('aria-label', text('Selected message actions', 'Ações das mensagens selecionadas'));
+      listHeader.append(actions);
+      const actionLabels = {archive:['Archive','Arquivar'], junk:['Report spam','Enviar para spam'], delete:['Delete','Excluir'], move:['Move to','Mover para'], more:['More actions','Mais ações']};
+      const labelAction = (kind, label) => {
+        const button = actions.querySelector(`[data-sm-action="${kind}"]`);
+        button.title = label; button.setAttribute('aria-label', label);
+      };
+      Object.entries(actionLabels).forEach(([kind, label]) => labelAction(kind, text(...label)));
+      const destination = kind => {
+        const env = window.rcmail?.env || {};
+        const id = kind === 'archive' ? env.archive_folder : env.markasjunk_spam_mailbox || env.junk_mailbox;
+        return id && Object.values(env.mailboxes || {}).some(box => box.id === id && !box.virtual && !box.noselect) ? id : null;
+      };
+      const actionCommand = kind => {
+        const rc = window.rcmail;
+        const plugin = kind === 'archive' ? 'plugin.archive' : 'plugin.markasjunk.junk';
+        if (Object.hasOwn(rc?.commands || {}, plugin)) return [plugin, ''];
+        return ['move', destination(kind)];
+      };
+      const syncActions = () => {
+        const rc = window.rcmail, list = rc?.message_list;
+        const uids = list?.get_selection(false) || [];
+        const selected = !!uids.length;
+        actions.hidden = !selected;
+        listHeader.classList.toggle('sm-has-selection', selected);
+        for (const kind of ['archive','junk']) {
+          const [command, folder] = actionCommand(kind);
+          const button = actions.querySelector(`[data-sm-action="${kind}"]`);
+          button.hidden = command === 'move' && !folder;
+          button.disabled = !selected || !rc?.commands[command] || command === 'move' && folder === rc.env.mailbox;
+        }
+        const markRead = uids.some(uid => list.rows[uid]?.unread);
+        actions.querySelector('[data-sm-action="mark"]').dataset.smMark = markRead ? 'read' : 'unread';
+        labelAction('mark', markRead ? text('Mark as read','Marcar como lida') : text('Mark as unread','Marcar como não lida'));
+        for (const kind of ['delete','mark','move']) actions.querySelector(`[data-sm-action="${kind}"]`).disabled = !selected || !rc?.commands[kind];
+        actions.querySelector('[data-sm-action="more"]').disabled = !selected || !document.querySelector('#message-menu');
+      };
+      actions.addEventListener('click', event => {
+        const button = event.target.closest('button[data-sm-action]');
+        if (!button || button.disabled) return;
+        event.preventDefault(); event.stopPropagation();
+        const kind = button.dataset.smAction;
+        if (kind === 'more') rcmail.show_menu({menu:'message-menu', link:button}, true, event);
+        else if (kind === 'archive' || kind === 'junk') {
+          const [command, folder] = actionCommand(kind);
+          if (command !== 'move' || folder) rcmail.command(command, folder, button, event);
+        } else rcmail.command(kind, kind === 'mark' ? button.dataset.smMark : '', button, event);
+      });
       const pagination = listHeader.parentElement.querySelector(':scope > .pagenav');
       if (pagination) {
         const paginationHome = document.createComment('native pagination');
@@ -146,10 +222,17 @@
         checkbox.checked = !!rows.length && selected === rows.length;
         checkbox.indeterminate = selected > 0 && selected < rows.length;
         if (list?.selection?.length && !selected) checkbox.indeterminate = true;
+        syncActions();
       };
-      checkbox.addEventListener('change', () => window.rcmail?.command(checkbox.checked ? 'select-all' : 'select-none', checkbox.checked ? 'page' : null));
-      const bindSelection = () => window.rcmail?.message_list?.addEventListener('select', syncSelection);
-      bindSelection(); window.rcmail?.addEventListener('init', bindSelection);
+      checkbox.addEventListener('change', () => window.rcmail?.command(checkbox.checked ? 'select-all' : 'select-none', checkbox.checked ? 'page' : ''));
+      let boundList;
+      const bindSelection = () => {
+        const list = window.rcmail?.message_list;
+        if (list && list !== boundList) {list.addEventListener('select', syncSelection); boundList = list;}
+        syncSelection();
+      };
+      bindSelection(); ['init','initlist'].forEach(event => window.rcmail?.addEventListener(event, bindSelection));
+      ['enable-command','listupdate','set-message'].forEach(event => window.rcmail?.addEventListener(event, syncActions));
       if (messageList) new MutationObserver(syncSelection).observe(messageList, {subtree:true, childList:true, attributes:true, attributeFilter:['class','hidden','checked']});
       messageList?.addEventListener('change', syncSelection);
       syncSelection();
@@ -239,7 +322,8 @@
     const frame = document.querySelector('body.task-mail.action-none #messagecontframe');
     if (frame) {
       frame.addEventListener('load', () => {
-        const src = frame.getAttribute('src') || '';
+        let src = frame.getAttribute('src') || '';
+        try {src = frame.contentWindow.location.href;} catch (_) {}
         const reading = !!src && !/watermark|blank|^about:/i.test(src);
         document.body.classList.toggle('sm-reading', reading);
       });

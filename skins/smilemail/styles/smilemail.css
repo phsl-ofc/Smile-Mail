@@ -81,6 +81,22 @@ html:root .sm-select-all{display:flex;align-items:center;justify-content:center;
 html:root .sm-select-all:hover{background:var(--sm-hover)}
 html:root .sm-select-all input{width:15px;height:15px;margin:0;accent-color:var(--sm-accent);cursor:pointer}
 html:root .sm-select-all:has(input:disabled){opacity:.38;cursor:default}
+html:root .sm-selection-actions{display:flex;align-items:center;flex:0 0 auto;gap:0;order:1}
+html:root .sm-selection-actions[hidden]{display:none!important}
+html:root .sm-selection-actions button{display:flex;align-items:center;justify-content:center;flex:0 0 40px;width:40px;height:40px;padding:10px;border:0;border-radius:50%;background:transparent;color:var(--sm-muted);cursor:pointer}
+html:root .sm-selection-actions button:hover{background:var(--sm-hover);color:var(--sm-text)}
+html:root .sm-selection-actions button:disabled{opacity:.38;cursor:default}
+html:root .sm-selection-actions button[hidden]{display:none}
+html:root .sm-selection-actions svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+html:root .sm-selection-divider{width:1px;height:24px;margin:0 8px;background:var(--sm-border)}
+html:root #messagelist-header.sm-has-selection .header-title,html:root #messagelist-header.sm-has-selection a.refresh,html:root #messagelist-header.sm-has-selection a.options{display:none!important}
+html:root #messagelist-header.sm-has-selection>.pagenav{order:2;margin-left:auto}
+html:root #messagelist td.flags .flag:has([id^="flagicn"]):before{display:none;content:none}
+html:root #messagelist td.flags [id^="flagicn"]{display:flex;align-items:center;justify-content:center;width:100%;height:100%;margin:0;padding:0;cursor:pointer;visibility:visible!important}
+html:root #messagelist td.flags [id^="flagicn"]:before{display:block;content:'\2606';width:24px;height:24px;font:400 24px/24px Arial,sans-serif!important;color:#80868b;visibility:visible!important}
+html:root #messagelist td.flags [id^="flagicn"].flagged:before{content:'\2605';color:#b06000!important}
+html:root.dark-mode #messagelist td.flags [id^="flagicn"].flagged:before{color:#fdd663!important}
+@media(min-width:769px) and (max-width:1100px){html:root #messagelist-header.sm-has-selection>.pagenav{display:none!important}}
 html:root .sm-mail-categories{display:flex;align-items:stretch;flex:0 0 auto;min-width:0;max-width:100%;height:60px;min-height:60px;border-bottom:1px solid var(--sm-border);background:var(--sm-surface);overflow-x:auto;scrollbar-width:thin;overscroll-behavior-x:contain}
 html:root .sm-category{position:relative;display:flex;align-items:center;gap:18px;flex:0 1 252px;min-width:160px;max-width:252px;height:59px;padding:0 24px 0 16px;color:var(--sm-text);text-decoration:none!important;white-space:nowrap;font-size:14px;line-height:20px}
 html:root .sm-category:hover{background:var(--sm-hover);color:var(--sm-text)}

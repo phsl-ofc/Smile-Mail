@@ -18,25 +18,41 @@ html:root.sm-compose-embedded #layout{display:flex!important;width:100%;height:1
 html:root.sm-compose-embedded #layout-menu,html:root.sm-compose-embedded #sm-app-header,html:root.sm-compose-embedded #layout-content>.header{display:none!important}
 html:root.sm-compose-embedded #layout-content{display:flex!important;flex:1!important;flex-direction:column;position:relative;width:100%!important;max-width:none!important;min-width:0;margin:0!important;padding:0!important;border:0!important;border-radius:0!important}
 html:root.sm-compose-embedded #compose-content{flex:1;min-height:0;overflow:hidden}
-html:root.sm-compose-embedded #compose-content>form{overflow:auto!important;min-height:0}
+html:root.sm-compose-embedded #compose-content>form{display:flex!important;flex-direction:column;flex:1 1 0;height:0!important;overflow:auto!important;min-height:0}
+html:root.sm-compose-embedded #compose-content>.formbuttons{display:none!important}
 html:root.sm-compose-embedded #compose-headers{padding:0 16px}
+html:root.sm-compose-embedded #compose-headers .compose-headers>.form-group.row{display:grid;grid-template-columns:72px minmax(0,1fr);flex:0 0 auto;gap:0;flex-wrap:nowrap}
+html:root.sm-compose-embedded #compose-headers .compose-headers>.form-group.row.hidden{display:none}
+html:root.sm-compose-embedded #compose-headers .compose-headers>.form-group.row>.col-form-label{width:auto;max-width:none;min-width:0;padding:8px 8px 8px 0;white-space:nowrap;word-break:normal;overflow-wrap:normal;font-size:13px}
+html:root.sm-compose-embedded #compose-headers .compose-headers>.form-group.row>.col-10{width:100%;max-width:none;min-width:0;padding:0}
+html:root.sm-compose-embedded #compose-headers .input-group{min-width:0;flex-wrap:nowrap}
+html:root.sm-compose-embedded #compose-headers .input-group-append{flex:0 0 auto}
+html:root.sm-compose-embedded #compose-headers .input-group-text.icon{width:32px;min-width:32px;justify-content:center;padding:0;font-size:16px}
+html:root.sm-compose-embedded #compose-headers .recipient-input{flex:1;min-width:0;width:0;margin:0;padding:0 8px 4px 0}
 html:root.sm-compose-embedded #compose-headers input,html:root.sm-compose-embedded #compose-headers select,html:root.sm-compose-embedded #compose-headers .recipient-input{font-size:14px;min-height:36px}
 html:root.sm-compose-embedded #compose-headers .compose-headers>div{min-height:36px}
 html:root.sm-compose-embedded #compose-headers .input-group-text{font-size:13px;min-width:48px}
-html:root.sm-compose-embedded #composebody{padding:16px;font-size:14px;min-height:180px!important;border:0}
-html:root.sm-compose-embedded #composebodycontainer{flex:1}
+html:root.sm-compose-embedded #composebodycontainer{display:flex;flex-direction:column;position:relative;flex:1 0 200px;min-height:200px;overflow:hidden}
+html:root.sm-compose-embedded #composebody{display:block;order:1;box-sizing:border-box;flex:1 1 0;width:100%!important;height:100%!important;min-height:0!important;padding:16px!important;overflow:auto!important;resize:none;font-size:14px;line-height:22px;border:0;border-radius:0}
+html:root.sm-compose-embedded #composebodycontainer .editor-toolbar{position:static;order:0;flex:0 0 34px;border:0;border-bottom:1px solid var(--sm-border);border-radius:0;background:var(--sm-soft)}
+html:root.sm-compose-embedded #composebodycontainer.ishtml .editor-toolbar{display:none!important}
+html:root.sm-compose-embedded #composebodycontainer>.tox-tinymce{order:1;flex:1 1 0;width:100%!important;height:0!important;min-height:0!important;border:0;border-radius:0}
 html:root.sm-compose-embedded #compose-attachments{flex:0 0 auto;max-height:100px;overflow:auto;margin:0;padding:0 16px;border:0}
 html:root.sm-compose-embedded #compose-attachments .upload-form,html:root.sm-compose-embedded #compose-attachments>.boxtitle{display:none}
 html:root.sm-compose-embedded #compose-attachments .attachmentslist{margin:0;padding:0}
 html:root.sm-compose-embedded .content-frame-navigation{position:static!important;display:flex!important;flex:0 0 auto;align-items:center;flex-wrap:wrap;gap:4px;padding:8px 12px!important;height:auto!important;min-height:60px;line-height:normal;border:0!important;background:var(--sm-surface)}
 html:root.sm-compose-embedded .content-frame-navigation>.buttons{display:flex;align-items:center;flex:0 0 auto;width:auto!important;margin:0!important;gap:4px}
 html:root.sm-compose-embedded .content-frame-navigation>.prev,html:root.sm-compose-embedded .content-frame-navigation>.next{display:none!important}
-html:root.sm-compose-embedded .content-frame-navigation .send{border-radius:24px!important;min-width:96px;min-height:38px;height:38px;font-size:14px;padding:8px 20px!important}
-html:root.sm-compose-embedded .sm-compose-tools{display:flex!important;align-items:center;flex:1;min-width:0;height:40px;padding:0!important;line-height:normal;background:transparent}
+html:root.sm-compose-embedded .content-frame-navigation .send{display:inline-flex;align-items:center;justify-content:center;gap:8px;max-width:none;border-radius:24px!important;min-width:112px;min-height:38px;height:38px;line-height:20px;font-size:14px;padding:8px 20px!important;background:var(--sm-accent);color:#fff}
+html:root.sm-compose-embedded .content-frame-navigation .send:before{content:'';display:block;flex:0 0 20px;width:20px;height:20px;margin:0;background:currentColor;mask:url('../images/icons/send.svg') center/contain no-repeat;-webkit-mask:url('../images/icons/send.svg') center/contain no-repeat}
+html:root.sm-compose-embedded .sm-compose-tools{display:flex!important;align-items:center;flex:1;min-width:96px;height:40px;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;padding:0!important;line-height:normal;background:transparent}
 html:root.sm-compose-embedded .sm-compose-tools .list-inline{display:flex;align-items:center;margin:0}
 html:root.sm-compose-embedded .sm-compose-tools>li{display:flex;align-items:center;float:none;width:auto;margin:0;padding:0;list-style:none}
 html:root.sm-compose-embedded .sm-compose-tools>li.spacer{display:none}
-html:root.sm-compose-embedded .sm-compose-tools a{width:32px;min-width:32px;height:36px;padding:8px 6px!important;margin:0!important}
+html:root.sm-compose-embedded .sm-compose-tools>.spacer{display:none}
+html:root.sm-compose-embedded .sm-compose-tools>.dropbutton{display:flex;align-items:center;flex:0 0 auto;width:auto;height:36px;max-width:none}
+html:root.sm-compose-embedded .sm-compose-tools a{display:inline-flex;align-items:center;justify-content:center;flex:0 0 32px;width:32px;min-width:32px;height:36px;padding:8px 6px!important;margin:0!important}
+html:root.sm-compose-embedded .sm-compose-tools a:before{margin:0;line-height:20px}
 html:root.sm-compose-embedded .sm-compose-tools a .inner{display:none!important}
 html:root.sm-compose-embedded .sm-compose-tools .options,html:root.sm-compose-embedded .sm-compose-tools .savedraft{display:none!important}
 html:root.sm-compose-embedded .sm-compose-options-toggle{flex:0 0 auto;width:auto;max-width:none;height:36px;line-height:20px;border:0;border-radius:4px;background:transparent;color:var(--sm-muted);font-size:12px;min-height:36px;padding:6px 8px;cursor:pointer}

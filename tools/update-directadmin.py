@@ -15,9 +15,9 @@ import urllib.request
 import uuid
 import zipfile
 
-VERSION = '2.2.0'
-URL = 'https://github.com/phsl-ofc/Smile-Mail/releases/download/v2.2.0/smilemail-roundcube-1.7.zip'
-SHA256 = '137c13b4c0879cf4a113c669cb79fbaebf59d633c2fe3e894643b1f4fe6a4737'
+VERSION = '2.2.1'
+URL = 'https://github.com/phsl-ofc/Smile-Mail/releases/download/v2.2.1/smilemail-roundcube-1.7.zip'
+SHA256 = '43b4a86e633892155b6f5772ed0de283f5c2638d8f79275fc0fef02c5ab2be49'
 
 
 def application_root(candidate):

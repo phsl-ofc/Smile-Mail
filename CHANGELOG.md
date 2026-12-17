@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.2.1 — 2026-12-16
+
+- Fixed native compose header widths, recipient controls and editor sizing, including TinyMCE and plain text inside the desktop window.
+- Kept the original Send control and removed duplicate draft actions created by Elastic's toolbar cloning.
+- Restored the attachment picker by moving the native toolbar controls outside their popup wrapper; native upload and attachment serialization remain intact.
+- Open messages and drafts with one click while preserving checkbox, modifier-key and star behavior. Reading view now follows the native frame location after navigation.
+- Added selected-message actions for archive, spam, delete, read/unread, move and more. Installed archive and junk plugins take precedence; configured-folder fallbacks use native move commands. Unavailable destinations are hidden.
+- Fixed star hit areas and filled/outline states for the native nested flag icon, with keyboard activation and accessible state in light and dark appearance.
+- Added regressions using the complete Elastic compose template and native list widget, including simulated attachment uploads, native command requests, star persistence and responsive selection controls.
+
 ## 2.2.0 — 2026-12-16
 
 - Added a desktop compose window inside the current page for new mail, replies, forwards and existing drafts, using the native Roundcube form and editor.

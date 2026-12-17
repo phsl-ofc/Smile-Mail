@@ -33,6 +33,8 @@ These are real renders of the theme in a **static interactive model**, with Engl
 ## Features
 
 - A wide inbox with a collapsible folder sidebar, compact message rows, checkboxes, stars and native pagination.
+- One-click message and draft opening. Checkboxes, stars and modifier-key selection retain their native behavior.
+- A selection toolbar for archive, spam, delete, read/unread, move and more. Archive and junk plugins are used when installed; configured destinations provide native move fallbacks. Missing destinations stay hidden.
 - Clear read and unread states, including a distinct surface, sender underline and side indicator in dark mode.
 - Quick settings for default, comfortable or compact density, light/dark appearance, and access to Roundcube settings.
 - Inbox as the first top shortcut, in the position of Gmail's Primary tab, followed by existing Drafts, Sent, Spam and Trash mailboxes. Shortcuts show the active mailbox and native unread count. Missing mailboxes are hidden; the theme never creates folders or classifies your mail.

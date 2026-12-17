@@ -18,6 +18,13 @@
  html:root body.sm-mobile-shell #layout-list>.searchbar .sm-account-avatar{width:32px;height:32px;flex-basis:32px;font-size:15px}
  html:root body.sm-mobile-shell #messagelist-header{order:1;height:40px;min-height:40px;padding:8px 16px 4px;border:0;background:var(--sm-surface)}
  html:root body.sm-mobile-shell #messagelist-header>a,html:root body.sm-mobile-shell #messagelist-header>.toolbar{display:none!important}
+ html:root body.sm-mobile-shell #messagelist-header.sm-has-selection{height:56px;min-height:56px;padding:4px 8px}
+ html:root body.sm-mobile-shell #messagelist-header.sm-has-selection>.toolbar{display:flex!important;align-items:center;margin:0;flex:0 0 40px}
+ html:root body.sm-mobile-shell #messagelist-header.sm-has-selection .sm-select-all{display:flex}
+ html:root body.sm-mobile-shell #messagelist-header.sm-has-selection .toolbar a,html:root body.sm-mobile-shell #messagelist-header.sm-has-selection .header-title{display:none!important}
+ html:root body.sm-mobile-shell #messagelist-header .sm-selection-actions{flex:1;justify-content:flex-end;min-width:0}
+ html:root body.sm-mobile-shell #messagelist-header .sm-selection-actions button{flex-basis:36px;width:36px;height:44px;padding:8px}
+ html:root body.sm-mobile-shell .sm-selection-divider{margin:0 4px}
  html:root body.sm-mobile-shell #messagelist-header .header-title{display:block!important;position:static;flex:1;width:auto;height:auto;padding:0;margin:0;font-size:11px;font-weight:500;line-height:24px;letter-spacing:.6px;text-align:left;text-transform:uppercase;color:var(--sm-muted)}
  html:root body.sm-mobile-shell .sm-mail-categories,html:root body.sm-mobile-shell #layout-list>.pagenav{display:none!important}
  html:root body.sm-mobile-shell #messagelist-content{order:2;padding-bottom:100px}
