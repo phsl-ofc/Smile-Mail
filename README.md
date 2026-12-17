@@ -84,6 +84,8 @@ If `skins_allowed` is restricted, add `smilemail` to the existing list. Existing
 
 For DirectAdmin, see the [Ubuntu/DirectAdmin installation guide](docs/DIRECTADMIN.md). Do not replace your full Roundcube configuration with an example file.
 
+An existing DirectAdmin installation can use the [updater with theme backups](tools/update-directadmin.py), which pins the 2.2.0 release checksum and preserves existing configuration. See the installation guide for the SSH command.
+
 ## Security and privacy
 
 The skin preserves native Roundcube login forms, security tokens, sanitized message rendering, suspicious-sender warnings, editor controls and plugin containers. Added message/account/attachment text is inserted through text properties, not interpreted as HTML. The only additional preference stored by the production skin is list density; appearance uses Elastic's native preference.

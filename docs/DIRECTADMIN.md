@@ -1,5 +1,25 @@
 # DirectAdmin on Ubuntu
 
+## Update an existing Smile Mail installation
+
+The [updater](../tools/update-directadmin.py) targets Smile Mail **2.2.0** on Roundcube **1.7.x**. It requires root access and Python 3. It resolves the DirectAdmin `public_html` symlink, verifies the release ZIP against its pinned SHA-256 and backs up both existing theme directories under `/root/smilemail-backup-*` before replacing them. It prepares both copies before the swap and attempts rollback if a swap fails.
+
+The active theme and CustomBuild's `custom/roundcube/skins/smilemail` are updated. Existing configuration files, mail data and user preferences remain in place. Locally edited theme files are replaced; their previous copies remain in the backup. No mail services are restarted.
+
+Download and inspect the updater, then run it through SSH:
+
+```bash
+script=$(mktemp)
+curl -fsSL https://raw.githubusercontent.com/phsl-ofc/Smile-Mail/main/tools/update-directadmin.py -o "$script" && sudo python3 "$script"
+rm -f -- "$script"
+```
+
+For a different application location, add `--roundcube /absolute/path/to/roundcube` to the Python command. Use the application root or its `public_html` entry point. Sign out, sign back in and refresh the browser with Ctrl+F5 after updating.
+
+The updater is validated with temporary filesystem fixtures, including a failed second swap and restoration of both themes. It has not been executed against a live DirectAdmin server as part of these checks.
+
+## First installation
+
 Install this theme into an existing Roundcube 1.7.x installation. DirectAdmin may expose a symlink to Roundcube's `public_html` directory, so first locate the **application root containing `config`, `plugins` and `skins`**. The skin belongs under that application root.
 
 1. Back up the existing Roundcube configuration, an existing `skins/smilemail`, and any CustomBuild override you will change.
